@@ -21,6 +21,21 @@ Agents with Git access can clone this repository. Agents with only a web reader 
 | [Research Swarm](skills/research-swarm/SKILL.md) | Reproduce one table cell and explain which sample choices move the estimate. |
 | [Review Swarm](skills/review-swarm/SKILL.md) | Review the onboarding flow for a first-time user. Keep the project untouched. |
 
+## Choosing a model for Codex workers
+
+When the active profile permits Codex delegation, these skills use `gpt-6.3-astra`. Choose the effort for each task before dispatch.
+
+| Effort | Examples |
+| --- | --- |
+| `xhigh` | Implement a variant, run a benchmark, gather sources or replay a test case |
+| `max` | Investigate a difficult failure, judge research evidence, decide on architecture or give a final release recommendation |
+
+A single swarm can use both levels. For example, replay an interrupted save at `xhigh` and assess a reproducible data loss bug at `max`. For controlled comparisons, keep each role's settings fixed across variants.
+
+Pass the model and effort explicitly. Keep both on retries. Keep existing Claude assignments. Where a profile replaces Grok roles with Codex, use the same effort rules and leave Grok disabled. Respect provider restrictions and report unavailable roles. Two independent runs on one provider do not count as a cross-provider review.
+
+These instructions guide dispatch. Installing the skills leaves your account, plugin settings and current chat unchanged. See [Codex subagents](https://developers.openai.com/codex/subagents) for model and effort controls.
+
 ## Claude Code on the web
 
 1. Sign in to your work account and open [Plugins](https://claude.ai/customize/plugins).

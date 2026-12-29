@@ -7,6 +7,8 @@ description: "Explore deliberately different visual or interaction designs with 
 
 Explore competing solutions to one design problem. Keep the purpose, audience, core content, constraints and most important action constant so the user can see what each idea buys. A named count or format takes priority. Keep the original project untouched during exploration. Integrate a direction only when requested.
 
+For authorized Codex workers, use `gpt-6.3-astra` at `xhigh` for building variants and `max` for consequential accessibility decisions and final design review. Keep Claude assignments intact. Respect the active profile and report unavailable routes without silently switching.
+
 ## Generate useful differences
 
 - Identify the conventional approaches and what they do well. Seek up to five alternatives that vary the information hierarchy, spatial organization or interaction model. Pick fewer when the alternatives would be cosmetic. A different color palette alone rarely constitutes a distinct solution.

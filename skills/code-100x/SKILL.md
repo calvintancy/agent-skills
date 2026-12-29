@@ -7,6 +7,8 @@ description: "Target a 100× speedup, cut code by half, turn past bug fixes into
 
 Use the current project or the user's named target. Resolve it from context. If the working directory contains unrelated projects and the target is ambiguous, ask which one before scanning or changing them.
 
+For authorized Codex workers, use `gpt-6.3-astra` at `xhigh` for routine benchmarks and implementation and `max` for difficult debugging, proof attempts and final correctness reviews. Keep Claude assignments intact. Respect the active profile and report unavailable routes without silently switching.
+
 ## Choose the scope
 
 A direct `code-100x` or `code-100x all` requests all four goals. Accept any combination of modes or their natural-language equivalents. When the user asks for one outcome, focus on it.

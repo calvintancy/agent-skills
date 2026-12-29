@@ -7,6 +7,8 @@ description: "Compare playable game variants, stress mechanics with seeded bots,
 
 Adapted from [Lauren Tan (@poteto)’s game development post](https://x.com/poteto/status/2131783153215766591). Work on the game the user has identified. If there is no game or project and the user has supplied no concept, ask which game to target. Keep the player's intended experience and the user's engine, assets and platform constraints.
 
+For authorized Codex workers, use `gpt-6.3-astra` at `xhigh` for routine playtests and `max` for hard state bugs, balance decisions and final reviews. Keep Claude assignments intact. Respect the active profile and report unavailable routes without silently switching.
+
 ## Invocation
 
 `game-swarm` runs all applicable modes on the target. Select individual modes or combine them in plain language. `audit` keeps the project untouched and uses isolated scratch space for authorized checks. For implementation runs, make and verify the improvements. Honor narrower directions and budgets.

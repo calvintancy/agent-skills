@@ -7,6 +7,8 @@ description: "Compare working app variants, stress-test user journeys and replay
 
 Pick a task someone needs to finish in the target app. Define success in terms they can verify, including what should persist after they leave and return. Preserve the user's platform, design, data rules and acceptance criteria. If the target is unclear, use the workspace and request to narrow it down before asking.
 
+For authorized Codex workers, use `gpt-6.3-astra` at `xhigh` for routine journey replays and `max` for difficult recovery bugs and release decisions. Keep Claude assignments intact. Respect the active profile and report unavailable routes without silently switching.
+
 ## Invocation
 
 `app-swarm` runs the applicable modes on the main workflow. Name modes in plain language to narrow the run. In an implementation task, keep and verify the best supported improvement. For `audit`, review-only or test-only requests, leave the project untouched, run permitted checks in isolation and report findings. If only a design is available, describe testable hypotheses and mark execution unverified.

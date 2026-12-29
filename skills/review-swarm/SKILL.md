@@ -7,6 +7,8 @@ description: "Review a product, feature, system or workflow from multiple perspe
 
 Start with the outcome someone needs. What counts as success, what would make them give up, and what must never go wrong? Use those answers to decide what to examine.
 
+For authorized Codex workers, use `gpt-6.3-astra` at `xhigh` for gathering evidence and `max` for high-impact findings and final recommendations. Keep Claude assignments intact. Respect the active profile and report unavailable routes without silently switching.
+
 ## Scope
 
 `review-swarm` applies the relevant principles below. Name any subset to focus the review. Default to a read-only assessment. `audit` makes that explicit. Only implement changes when requested, including with `fix`. Preserve existing work, constraints and data. Use isolated experiments for actions that could affect real users, accounts or shared state. A review grants no permission to publish or change external systems.

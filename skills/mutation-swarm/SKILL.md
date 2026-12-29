@@ -7,6 +7,8 @@ description: "Test whether a passing suite detects plausible defects by making i
 
 Choose a behavior where an undetected bug matters. Demonstrate which faults the current tests detect. `audit` and review-only requests leave the project untouched. In a `fix` or test-improvement task, keep the smallest effective tests in the project. Keep mutations in disposable copies only.
 
+For authorized Codex workers, use `gpt-6.3-astra` at `xhigh` for generating and replaying mutations and `max` for ambiguous survivors and final judgments about test coverage. Keep Claude assignments intact. Respect the active profile and report unavailable routes without silently switching.
+
 ## Experiment
 
 1. Preserve the actual starting state, including uncommitted files. Use a private scratch copy, disposable stores and contained effects. Never mutate the live checkout, external services, credentials, safety controls supervising the run or shared data. To test a guard, use an isolated decision function and simulated readings while the real guard stays active.

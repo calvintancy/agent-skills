@@ -7,6 +7,8 @@ description: "Measure whether an agent skill or instruction improves outcomes us
 
 Test the value of a specific instruction or skill. Preserve the active installation. Treat the result as evidence for a decision, never permission to delete, disable or edit the user's configuration.
 
+For authorized Codex workers, use `gpt-6.3-astra` at `xhigh` for routine trial preparation and `max` for consequential grading and final judgments. Fix the effort for each role across all comparison arms. Keep Claude assignments intact. Respect the active profile and report unavailable routes without silently switching.
+
 ## Define the experiment
 
 - `plan` produces a task set, rubric and budget. `run` executes authorized comparisons. `score` evaluates existing evidence. A direct evaluation request includes feasible runs. A review-only request leaves the subject untouched.

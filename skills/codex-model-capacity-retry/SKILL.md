@@ -46,7 +46,7 @@ Never retry into a non-empty root. Never let a recovery worker modify earlier at
 - If no other lane can provide such an event, use progressively spaced retry checks through the product's wait or monitoring mechanism, capped at 60 seconds between checks while the session is actively orchestrating. Do not spin or use blocking sleeps longer than 60 seconds.
 - Reset the immediate-attempt counter only after a real capacity-change event.
 - Continue event-driven retries while the task remains authorized and every active resource guard passes.
-- Do not switch provider, model, or effort merely because the warning suggests it. Switch only when the active configuration contains an allowed alternative and the user has authorized that policy. A Sol-only configuration stays Sol-only.
+- Do not switch provider, model, or effort merely because the warning suggests it. Switch only when the active configuration contains an allowed alternative and the user has authorized that policy. For a Codex task assigned to `gpt-6.3-astra`, retain its original `xhigh` or `max` effort across restarts.
 
 The coordinator owns the retry loop. It should retry automatically without asking the user after each capacity rejection. Stop only when the task succeeds and passes its normal verification gate, the user cancels or pauses it, an active quota or resource guard stops work, or the configured route becomes unavailable for a reason other than transient capacity. A session that is no longer executing cannot retry by itself; persist the queued brief and attempt record so the next active orchestration turn resumes it.
 

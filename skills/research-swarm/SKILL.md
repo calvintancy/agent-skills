@@ -9,6 +9,8 @@ Anchor the work to one precise empirical claim, table cell, figure or contrast. 
 
 Use relevant authorized real data and private outputs locally. Honor explicit restrictions on data, methods and visibility. Never send private material to external tools or delegates without authorization. Give permitted reviewers the same limits. If data are unavailable, distinguish design review, fixture checks and saved-output checks from a rerun or an independent implementation.
 
+For authorized Codex workers, use `gpt-6.3-astra` at `xhigh` for mechanical checks and `max` for identification, conflicting evidence and final research judgments. Keep Claude assignments intact. Respect the active profile and report unavailable routes without silently switching.
+
 ## Set the target
 
 Record the source version, sample, unit, window, treatment, comparison, outcome, estimand, estimator, inference unit and exact claim. Define sign, scale, economically meaningful differences and tolerances before looking at alternative results. Keep published rounding separate from numerical tolerance. Preserve release dates, file hashes, software versions, input lineage and seeds. Check for shipped outputs, overwritten inputs and cached steps.
