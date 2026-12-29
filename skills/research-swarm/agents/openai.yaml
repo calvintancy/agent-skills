@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Swarm"
+  short_description: "Reproduce an estimate and test its sensitivity"
+  default_prompt: "Use $research-swarm to reproduce the central empirical result and identify which defensible choices change the conclusion."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Lab"
+  short_description: "Measure how much a skill helps on matched tasks"
+  default_prompt: "Use $skill-lab to compare this skill with a leaner version and a no-skill control on the same tasks."

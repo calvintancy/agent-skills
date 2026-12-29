@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Swarm"
+  short_description: "Compare game variants and replay bot failures"
+  default_prompt: "Use $game-swarm on this game to compare variants, stress-test the mechanics and verify the winning build."

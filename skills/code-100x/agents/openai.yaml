@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code 100x"
+  short_description: "Speed up code, simplify it, and verify its behavior"
+  default_prompt: "Use $code-100x on this project for all four goals and report the measured results and remaining gaps."

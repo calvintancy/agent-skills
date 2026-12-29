@@ -1,0 +1,1563 @@
+[
+  {
+    "name": "adjudication-sheets",
+    "repository": "kennethkhoocy/applied-micro-skills",
+    "ref": "28d6f6445e745711fc64a4faeebca35eac1b2b02",
+    "path": "plugins/applied-micro/skills/adjudication-sheets/SKILL.md",
+    "url": "https://github.com/kennethkhoocy/applied-micro-skills/blob/28d6f6445e745711fc64a4faeebca35eac1b2b02/plugins/applied-micro/skills/adjudication-sheets/SKILL.md"
+  },
+  {
+    "name": "adversarial-empirical-review",
+    "repository": "kennethkhoocy/applied-micro-skills",
+    "ref": "28d6f6445e745711fc64a4faeebca35eac1b2b02",
+    "path": "plugins/applied-micro/skills/adversarial-empirical-review/SKILL.md",
+    "url": "https://github.com/kennethkhoocy/applied-micro-skills/blob/28d6f6445e745711fc64a4faeebca35eac1b2b02/plugins/applied-micro/skills/adversarial-empirical-review/SKILL.md"
+  },
+  {
+    "name": "annotator-input-parity-check",
+    "repository": "kennethkhoocy/applied-micro-skills",
+    "ref": "28d6f6445e745711fc64a4faeebca35eac1b2b02",
+    "path": "plugins/applied-micro/skills/annotator-input-parity-check/SKILL.md",
+    "url": "https://github.com/kennethkhoocy/applied-micro-skills/blob/28d6f6445e745711fc64a4faeebca35eac1b2b02/plugins/applied-micro/skills/annotator-input-parity-check/SKILL.md"
+  },
+  {
+    "name": "asyncopenai-concurrency-httpx-pool",
+    "repository": "kennethkhoocy/applied-micro-skills",
+    "ref": "28d6f6445e745711fc64a4faeebca35eac1b2b02",
+    "path": "plugins/applied-micro/skills/asyncopenai-concurrency-httpx-pool/SKILL.md",
+    "url": "https://github.com/kennethkhoocy/applied-micro-skills/blob/28d6f6445e745711fc64a4faeebca35eac1b2b02/plugins/applied-micro/skills/asyncopenai-concurrency-httpx-pool/SKILL.md"
+  },
+  {
+    "name": "cite-placement",
+    "repository": "kennethkhoocy/applied-micro-skills",
+    "ref": "28d6f6445e745711fc64a4faeebca35eac1b2b02",
+    "path": "plugins/applied-micro/skills/cite-placement/SKILL.md",
+    "url": "https://github.com/kennethkhoocy/applied-micro-skills/blob/28d6f6445e745711fc64a4faeebca35eac1b2b02/plugins/applied-micro/skills/cite-placement/SKILL.md"
+  },
+  {
+    "name": "download-gated-pdfs",
+    "repository": "kennethkhoocy/applied-micro-skills",
+    "ref": "28d6f6445e745711fc64a4faeebca35eac1b2b02",
+    "path": "plugins/applied-micro/skills/download-gated-pdfs/SKILL.md",
+    "url": "https://github.com/kennethkhoocy/applied-micro-skills/blob/28d6f6445e745711fc64a4faeebca35eac1b2b02/plugins/applied-micro/skills/download-gated-pdfs/SKILL.md"
+  },
+  {
+    "name": "event-study-cars",
+    "repository": "kennethkhoocy/applied-micro-skills",
+    "ref": "28d6f6445e745711fc64a4faeebca35eac1b2b02",
+    "path": "plugins/applied-micro/skills/event-study-cars/SKILL.md",
+    "url": "https://github.com/kennethkhoocy/applied-micro-skills/blob/28d6f6445e745711fc64a4faeebca35eac1b2b02/plugins/applied-micro/skills/event-study-cars/SKILL.md"
+  },
+  {
+    "name": "latex-empirical-tables",
+    "repository": "kennethkhoocy/applied-micro-skills",
+    "ref": "28d6f6445e745711fc64a4faeebca35eac1b2b02",
+    "path": "plugins/applied-micro/skills/latex-empirical-tables/SKILL.md",
+    "url": "https://github.com/kennethkhoocy/applied-micro-skills/blob/28d6f6445e745711fc64a4faeebca35eac1b2b02/plugins/applied-micro/skills/latex-empirical-tables/SKILL.md"
+  },
+  {
+    "name": "latex-to-word",
+    "repository": "kennethkhoocy/applied-micro-skills",
+    "ref": "28d6f6445e745711fc64a4faeebca35eac1b2b02",
+    "path": "plugins/applied-micro/skills/latex-to-word/SKILL.md",
+    "url": "https://github.com/kennethkhoocy/applied-micro-skills/blob/28d6f6445e745711fc64a4faeebca35eac1b2b02/plugins/applied-micro/skills/latex-to-word/SKILL.md"
+  },
+  {
+    "name": "llm-campaign-drift-gate",
+    "repository": "kennethkhoocy/applied-micro-skills",
+    "ref": "28d6f6445e745711fc64a4faeebca35eac1b2b02",
+    "path": "plugins/applied-micro/skills/llm-campaign-drift-gate/SKILL.md",
+    "url": "https://github.com/kennethkhoocy/applied-micro-skills/blob/28d6f6445e745711fc64a4faeebca35eac1b2b02/plugins/applied-micro/skills/llm-campaign-drift-gate/SKILL.md"
+  },
+  {
+    "name": "llm-gold-bound-failure-check",
+    "repository": "kennethkhoocy/applied-micro-skills",
+    "ref": "28d6f6445e745711fc64a4faeebca35eac1b2b02",
+    "path": "plugins/applied-micro/skills/llm-gold-bound-failure-check/SKILL.md",
+    "url": "https://github.com/kennethkhoocy/applied-micro-skills/blob/28d6f6445e745711fc64a4faeebca35eac1b2b02/plugins/applied-micro/skills/llm-gold-bound-failure-check/SKILL.md"
+  },
+  {
+    "name": "markdown-to-pdf",
+    "repository": "kennethkhoocy/applied-micro-skills",
+    "ref": "28d6f6445e745711fc64a4faeebca35eac1b2b02",
+    "path": "plugins/applied-micro/skills/markdown-to-pdf/SKILL.md",
+    "url": "https://github.com/kennethkhoocy/applied-micro-skills/blob/28d6f6445e745711fc64a4faeebca35eac1b2b02/plugins/applied-micro/skills/markdown-to-pdf/SKILL.md"
+  },
+  {
+    "name": "pyfixest-cupy64-absorbed-regressors",
+    "repository": "kennethkhoocy/applied-micro-skills",
+    "ref": "28d6f6445e745711fc64a4faeebca35eac1b2b02",
+    "path": "plugins/applied-micro/skills/pyfixest-cupy64-absorbed-regressors/SKILL.md",
+    "url": "https://github.com/kennethkhoocy/applied-micro-skills/blob/28d6f6445e745711fc64a4faeebca35eac1b2b02/plugins/applied-micro/skills/pyfixest-cupy64-absorbed-regressors/SKILL.md"
+  },
+  {
+    "name": "pyfixest-grid-sharding",
+    "repository": "kennethkhoocy/applied-micro-skills",
+    "ref": "28d6f6445e745711fc64a4faeebca35eac1b2b02",
+    "path": "plugins/applied-micro/skills/pyfixest-grid-sharding/SKILL.md",
+    "url": "https://github.com/kennethkhoocy/applied-micro-skills/blob/28d6f6445e745711fc64a4faeebca35eac1b2b02/plugins/applied-micro/skills/pyfixest-grid-sharding/SKILL.md"
+  },
+  {
+    "name": "stata-style-figures",
+    "repository": "kennethkhoocy/applied-micro-skills",
+    "ref": "28d6f6445e745711fc64a4faeebca35eac1b2b02",
+    "path": "plugins/applied-micro/skills/stata-style-figures/SKILL.md",
+    "url": "https://github.com/kennethkhoocy/applied-micro-skills/blob/28d6f6445e745711fc64a4faeebca35eac1b2b02/plugins/applied-micro/skills/stata-style-figures/SKILL.md"
+  },
+  {
+    "name": "stata",
+    "repository": "kennethkhoocy/applied-micro-skills",
+    "ref": "28d6f6445e745711fc64a4faeebca35eac1b2b02",
+    "path": "plugins/applied-micro/skills/stata/SKILL.md",
+    "url": "https://github.com/kennethkhoocy/applied-micro-skills/blob/28d6f6445e745711fc64a4faeebca35eac1b2b02/plugins/applied-micro/skills/stata/SKILL.md"
+  },
+  {
+    "name": "wrds",
+    "repository": "kennethkhoocy/applied-micro-skills",
+    "ref": "28d6f6445e745711fc64a4faeebca35eac1b2b02",
+    "path": "plugins/applied-micro/skills/wrds/SKILL.md",
+    "url": "https://github.com/kennethkhoocy/applied-micro-skills/blob/28d6f6445e745711fc64a4faeebca35eac1b2b02/plugins/applied-micro/skills/wrds/SKILL.md"
+  },
+  {
+    "name": "lit-review-orchestrator",
+    "repository": "kennethkhoocy/lit-review-orchestrator",
+    "ref": "68d7d1c4163329852ec0a94a31c4b6587fa0b029",
+    "path": "SKILL.md",
+    "url": "https://github.com/kennethkhoocy/lit-review-orchestrator/blob/68d7d1c4163329852ec0a94a31c4b6587fa0b029/SKILL.md"
+  },
+  {
+    "name": "deepresearch-search",
+    "repository": "kennethkhoocy/lit-review-orchestrator",
+    "ref": "68d7d1c4163329852ec0a94a31c4b6587fa0b029",
+    "path": "deepresearch-search/SKILL.md",
+    "url": "https://github.com/kennethkhoocy/lit-review-orchestrator/blob/68d7d1c4163329852ec0a94a31c4b6587fa0b029/deepresearch-search/SKILL.md"
+  },
+  {
+    "name": "freesearch-search",
+    "repository": "kennethkhoocy/lit-review-orchestrator",
+    "ref": "68d7d1c4163329852ec0a94a31c4b6587fa0b029",
+    "path": "freesearch-search/SKILL.md",
+    "url": "https://github.com/kennethkhoocy/lit-review-orchestrator/blob/68d7d1c4163329852ec0a94a31c4b6587fa0b029/freesearch-search/SKILL.md"
+  },
+  {
+    "name": "lit-dedup",
+    "repository": "kennethkhoocy/lit-review-orchestrator",
+    "ref": "68d7d1c4163329852ec0a94a31c4b6587fa0b029",
+    "path": "lit-dedup/SKILL.md",
+    "url": "https://github.com/kennethkhoocy/lit-review-orchestrator/blob/68d7d1c4163329852ec0a94a31c4b6587fa0b029/lit-dedup/SKILL.md"
+  },
+  {
+    "name": "lit-screen",
+    "repository": "kennethkhoocy/lit-review-orchestrator",
+    "ref": "68d7d1c4163329852ec0a94a31c4b6587fa0b029",
+    "path": "lit-screen/SKILL.md",
+    "url": "https://github.com/kennethkhoocy/lit-review-orchestrator/blob/68d7d1c4163329852ec0a94a31c4b6587fa0b029/lit-screen/SKILL.md"
+  },
+  {
+    "name": "scholarlabs-search",
+    "repository": "kennethkhoocy/lit-review-orchestrator",
+    "ref": "68d7d1c4163329852ec0a94a31c4b6587fa0b029",
+    "path": "scholarlabs-search/SKILL.md",
+    "url": "https://github.com/kennethkhoocy/lit-review-orchestrator/blob/68d7d1c4163329852ec0a94a31c4b6587fa0b029/scholarlabs-search/SKILL.md"
+  },
+  {
+    "name": "supplementary-search",
+    "repository": "kennethkhoocy/lit-review-orchestrator",
+    "ref": "68d7d1c4163329852ec0a94a31c4b6587fa0b029",
+    "path": "supplementary-search/SKILL.md",
+    "url": "https://github.com/kennethkhoocy/lit-review-orchestrator/blob/68d7d1c4163329852ec0a94a31c4b6587fa0b029/supplementary-search/SKILL.md"
+  },
+  {
+    "name": "undermind-search",
+    "repository": "kennethkhoocy/lit-review-orchestrator",
+    "ref": "68d7d1c4163329852ec0a94a31c4b6587fa0b029",
+    "path": "undermind-search/SKILL.md",
+    "url": "https://github.com/kennethkhoocy/lit-review-orchestrator/blob/68d7d1c4163329852ec0a94a31c4b6587fa0b029/undermind-search/SKILL.md"
+  },
+  {
+    "name": "websearch-search",
+    "repository": "kennethkhoocy/lit-review-orchestrator",
+    "ref": "68d7d1c4163329852ec0a94a31c4b6587fa0b029",
+    "path": "websearch-search/SKILL.md",
+    "url": "https://github.com/kennethkhoocy/lit-review-orchestrator/blob/68d7d1c4163329852ec0a94a31c4b6587fa0b029/websearch-search/SKILL.md"
+  },
+  {
+    "name": "algorithmic-art",
+    "repository": "anthropics/skills",
+    "ref": "719bc4d770751e89b8937629f83a2f87bcdef070",
+    "path": "skills/algorithmic-art/SKILL.md",
+    "url": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/algorithmic-art/SKILL.md"
+  },
+  {
+    "name": "brand-guidelines",
+    "repository": "anthropics/skills",
+    "ref": "719bc4d770751e89b8937629f83a2f87bcdef070",
+    "path": "skills/brand-guidelines/SKILL.md",
+    "url": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/brand-guidelines/SKILL.md"
+  },
+  {
+    "name": "canvas-design",
+    "repository": "anthropics/skills",
+    "ref": "719bc4d770751e89b8937629f83a2f87bcdef070",
+    "path": "skills/canvas-design/SKILL.md",
+    "url": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/canvas-design/SKILL.md"
+  },
+  {
+    "name": "claude-api",
+    "repository": "anthropics/skills",
+    "ref": "719bc4d770751e89b8937629f83a2f87bcdef070",
+    "path": "skills/claude-api/SKILL.md",
+    "url": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/claude-api/SKILL.md"
+  },
+  {
+    "name": "doc-coauthoring",
+    "repository": "anthropics/skills",
+    "ref": "719bc4d770751e89b8937629f83a2f87bcdef070",
+    "path": "skills/doc-coauthoring/SKILL.md",
+    "url": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/doc-coauthoring/SKILL.md"
+  },
+  {
+    "name": "docx",
+    "repository": "anthropics/skills",
+    "ref": "719bc4d770751e89b8937629f83a2f87bcdef070",
+    "path": "skills/docx/SKILL.md",
+    "url": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/docx/SKILL.md"
+  },
+  {
+    "name": "frontend-design",
+    "repository": "anthropics/skills",
+    "ref": "719bc4d770751e89b8937629f83a2f87bcdef070",
+    "path": "skills/frontend-design/SKILL.md",
+    "url": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/frontend-design/SKILL.md"
+  },
+  {
+    "name": "internal-comms",
+    "repository": "anthropics/skills",
+    "ref": "719bc4d770751e89b8937629f83a2f87bcdef070",
+    "path": "skills/internal-comms/SKILL.md",
+    "url": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/internal-comms/SKILL.md"
+  },
+  {
+    "name": "mcp-builder",
+    "repository": "anthropics/skills",
+    "ref": "719bc4d770751e89b8937629f83a2f87bcdef070",
+    "path": "skills/mcp-builder/SKILL.md",
+    "url": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/mcp-builder/SKILL.md"
+  },
+  {
+    "name": "pdf",
+    "repository": "anthropics/skills",
+    "ref": "719bc4d770751e89b8937629f83a2f87bcdef070",
+    "path": "skills/pdf/SKILL.md",
+    "url": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/pdf/SKILL.md"
+  },
+  {
+    "name": "pptx",
+    "repository": "anthropics/skills",
+    "ref": "719bc4d770751e89b8937629f83a2f87bcdef070",
+    "path": "skills/pptx/SKILL.md",
+    "url": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/pptx/SKILL.md"
+  },
+  {
+    "name": "skill-creator",
+    "repository": "anthropics/skills",
+    "ref": "719bc4d770751e89b8937629f83a2f87bcdef070",
+    "path": "skills/skill-creator/SKILL.md",
+    "url": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/skill-creator/SKILL.md"
+  },
+  {
+    "name": "slack-gif-creator",
+    "repository": "anthropics/skills",
+    "ref": "719bc4d770751e89b8937629f83a2f87bcdef070",
+    "path": "skills/slack-gif-creator/SKILL.md",
+    "url": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/slack-gif-creator/SKILL.md"
+  },
+  {
+    "name": "theme-factory",
+    "repository": "anthropics/skills",
+    "ref": "719bc4d770751e89b8937629f83a2f87bcdef070",
+    "path": "skills/theme-factory/SKILL.md",
+    "url": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/theme-factory/SKILL.md"
+  },
+  {
+    "name": "web-artifacts-builder",
+    "repository": "anthropics/skills",
+    "ref": "719bc4d770751e89b8937629f83a2f87bcdef070",
+    "path": "skills/web-artifacts-builder/SKILL.md",
+    "url": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/web-artifacts-builder/SKILL.md"
+  },
+  {
+    "name": "webapp-testing",
+    "repository": "anthropics/skills",
+    "ref": "719bc4d770751e89b8937629f83a2f87bcdef070",
+    "path": "skills/webapp-testing/SKILL.md",
+    "url": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/webapp-testing/SKILL.md"
+  },
+  {
+    "name": "xlsx",
+    "repository": "anthropics/skills",
+    "ref": "719bc4d770751e89b8937629f83a2f87bcdef070",
+    "path": "skills/xlsx/SKILL.md",
+    "url": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/xlsx/SKILL.md"
+  },
+  {
+    "name": "find-skills",
+    "repository": "vercel-labs/skills",
+    "ref": "f58cf8a2efce7e17020659d6d2b876f7eafcb878",
+    "path": "skills/find-skills/SKILL.md",
+    "url": "https://github.com/vercel-labs/skills/blob/f58cf8a2efce7e17020659d6d2b876f7eafcb878/skills/find-skills/SKILL.md"
+  },
+  {
+    "name": "humanizer",
+    "repository": "blader/humanizer",
+    "ref": "897c4c2d4ba6af94e842382c0a1df9fea419e121",
+    "path": "SKILL.md",
+    "url": "https://github.com/blader/humanizer/blob/897c4c2d4ba6af94e842382c0a1df9fea419e121/SKILL.md"
+  },
+  {
+    "name": "matlab",
+    "repository": "K-Dense-AI/scientific-agent-skills",
+    "ref": "cf1d86a151032053f89089b79f24642240b754cb",
+    "path": "skills/matlab/SKILL.md",
+    "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/matlab/SKILL.md"
+  },
+  {
+    "name": "pua",
+    "repository": "tanweai/pua",
+    "ref": "e6e6cd237ad17750d179674bff52f8184abea8fd",
+    "path": "skills/pua/SKILL.md",
+    "url": "https://github.com/tanweai/pua/blob/e6e6cd237ad17750d179674bff52f8184abea8fd/skills/pua/SKILL.md"
+  },
+  {
+    "name": "pua-en",
+    "repository": "tanweai/pua",
+    "ref": "e6e6cd237ad17750d179674bff52f8184abea8fd",
+    "path": "skills/pua-en/SKILL.md",
+    "url": "https://github.com/tanweai/pua/blob/e6e6cd237ad17750d179674bff52f8184abea8fd/skills/pua-en/SKILL.md"
+  },
+  {
+    "name": "ux-writing",
+    "repository": "content-designer/ux-writing-skill",
+    "ref": "4fe50e70d6935d39488dee2b412298f73e1f3be9",
+    "path": "SKILL.md",
+    "url": "https://github.com/content-designer/ux-writing-skill/blob/4fe50e70d6935d39488dee2b412298f73e1f3be9/SKILL.md"
+  },
+  {
+    "name": "impeccable",
+    "repository": "pbakaus/impeccable",
+    "ref": "627cccb231eb9d83bd38ef8bcdbbae0fca7d3048",
+    "path": ".agents/skills/impeccable/SKILL.md",
+    "url": "https://github.com/pbakaus/impeccable/blob/627cccb231eb9d83bd38ef8bcdbbae0fca7d3048/.agents/skills/impeccable/SKILL.md"
+  },
+  {
+    "name": "claudeception",
+    "repository": "blader/Claudeception",
+    "ref": "62dbb91d1183a866b5cf40079265c825b2695843",
+    "path": "SKILL.md",
+    "url": "https://github.com/blader/Claudeception/blob/62dbb91d1183a866b5cf40079265c825b2695843/SKILL.md"
+  },
+  {
+    "name": "nextjs-server-side-error-debugging",
+    "repository": "blader/Claudeception",
+    "ref": "62dbb91d1183a866b5cf40079265c825b2695843",
+    "path": "examples/nextjs-server-side-error-debugging/SKILL.md",
+    "url": "https://github.com/blader/Claudeception/blob/62dbb91d1183a866b5cf40079265c825b2695843/examples/nextjs-server-side-error-debugging/SKILL.md"
+  },
+  {
+    "name": "prisma-connection-pool-exhaustion",
+    "repository": "blader/Claudeception",
+    "ref": "62dbb91d1183a866b5cf40079265c825b2695843",
+    "path": "examples/prisma-connection-pool-exhaustion/SKILL.md",
+    "url": "https://github.com/blader/Claudeception/blob/62dbb91d1183a866b5cf40079265c825b2695843/examples/prisma-connection-pool-exhaustion/SKILL.md"
+  },
+  {
+    "name": "typescript-circular-dependency",
+    "repository": "blader/Claudeception",
+    "ref": "62dbb91d1183a866b5cf40079265c825b2695843",
+    "path": "examples/typescript-circular-dependency/SKILL.md",
+    "url": "https://github.com/blader/Claudeception/blob/62dbb91d1183a866b5cf40079265c825b2695843/examples/typescript-circular-dependency/SKILL.md"
+  },
+  {
+    "name": "architect",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/architect/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/architect/SKILL.md"
+  },
+  {
+    "name": "arena",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/arena/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/arena/SKILL.md"
+  },
+  {
+    "name": "automate-me",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/automate-me/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/automate-me/SKILL.md"
+  },
+  {
+    "name": "benchmark-checklist",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/benchmark-checklist/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/benchmark-checklist/SKILL.md"
+  },
+  {
+    "name": "blast-radius",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/blast-radius/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/blast-radius/SKILL.md"
+  },
+  {
+    "name": "bro",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/bro/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/bro/SKILL.md"
+  },
+  {
+    "name": "correct",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/correct/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/correct/SKILL.md"
+  },
+  {
+    "name": "create-formal-verification-skill",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/create-formal-verification-skill/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/create-formal-verification-skill/SKILL.md"
+  },
+  {
+    "name": "create-verification-skill",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/create-verification-skill/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/create-verification-skill/SKILL.md"
+  },
+  {
+    "name": "figure-it-out",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/figure-it-out/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/figure-it-out/SKILL.md"
+  },
+  {
+    "name": "how",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/how/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/how/SKILL.md"
+  },
+  {
+    "name": "in-your-own-words",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/in-your-own-words/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/in-your-own-words/SKILL.md"
+  },
+  {
+    "name": "interrogate",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/interrogate/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/interrogate/SKILL.md"
+  },
+  {
+    "name": "ketchup-video",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/ketchup-video/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/ketchup-video/SKILL.md"
+  },
+  {
+    "name": "ketchup",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/ketchup/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/ketchup/SKILL.md"
+  },
+  {
+    "name": "maintain-formal-verification-skill",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/maintain-formal-verification-skill/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/maintain-formal-verification-skill/SKILL.md"
+  },
+  {
+    "name": "maintain-verification-skill",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/maintain-verification-skill/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/maintain-verification-skill/SKILL.md"
+  },
+  {
+    "name": "make-bot-ui",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/make-bot-ui/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/make-bot-ui/SKILL.md"
+  },
+  {
+    "name": "no-comments",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/no-comments/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/no-comments/SKILL.md"
+  },
+  {
+    "name": "no-prose",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/no-prose/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/no-prose/SKILL.md"
+  },
+  {
+    "name": "poteto-help",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/poteto-help/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/poteto-help/SKILL.md"
+  },
+  {
+    "name": "poteto-mode",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/poteto-mode/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/poteto-mode/SKILL.md"
+  },
+  {
+    "name": "principle-attack-the-premise",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/principle-attack-the-premise/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/principle-attack-the-premise/SKILL.md"
+  },
+  {
+    "name": "principle-boundary-discipline",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/principle-boundary-discipline/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/principle-boundary-discipline/SKILL.md"
+  },
+  {
+    "name": "principle-build-the-lever",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/principle-build-the-lever/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/principle-build-the-lever/SKILL.md"
+  },
+  {
+    "name": "principle-encode-lessons-in-structure",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/principle-encode-lessons-in-structure/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/principle-encode-lessons-in-structure/SKILL.md"
+  },
+  {
+    "name": "principle-exhaust-the-design-space",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/principle-exhaust-the-design-space/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/principle-exhaust-the-design-space/SKILL.md"
+  },
+  {
+    "name": "principle-experience-first",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/principle-experience-first/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/principle-experience-first/SKILL.md"
+  },
+  {
+    "name": "principle-explain-the-number",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/principle-explain-the-number/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/principle-explain-the-number/SKILL.md"
+  },
+  {
+    "name": "principle-fix-root-causes",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/principle-fix-root-causes/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/principle-fix-root-causes/SKILL.md"
+  },
+  {
+    "name": "principle-foundational-thinking",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/principle-foundational-thinking/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/principle-foundational-thinking/SKILL.md"
+  },
+  {
+    "name": "principle-guard-the-context-window",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/principle-guard-the-context-window/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/principle-guard-the-context-window/SKILL.md"
+  },
+  {
+    "name": "principle-laziness-protocol",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/principle-laziness-protocol/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/principle-laziness-protocol/SKILL.md"
+  },
+  {
+    "name": "principle-make-operations-idempotent",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/principle-make-operations-idempotent/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/principle-make-operations-idempotent/SKILL.md"
+  },
+  {
+    "name": "principle-migrate-callers-then-delete-legacy-apis",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md"
+  },
+  {
+    "name": "principle-minimize-reader-load",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/principle-minimize-reader-load/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/principle-minimize-reader-load/SKILL.md"
+  },
+  {
+    "name": "principle-model-the-domain",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/principle-model-the-domain/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/principle-model-the-domain/SKILL.md"
+  },
+  {
+    "name": "principle-never-block-on-the-human",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/principle-never-block-on-the-human/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/principle-never-block-on-the-human/SKILL.md"
+  },
+  {
+    "name": "principle-outcome-oriented-execution",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/principle-outcome-oriented-execution/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/principle-outcome-oriented-execution/SKILL.md"
+  },
+  {
+    "name": "principle-prove-it-works",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/principle-prove-it-works/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/principle-prove-it-works/SKILL.md"
+  },
+  {
+    "name": "principle-redesign-from-first-principles",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/principle-redesign-from-first-principles/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/principle-redesign-from-first-principles/SKILL.md"
+  },
+  {
+    "name": "principle-separate-before-serializing-shared-state",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/principle-separate-before-serializing-shared-state/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/principle-separate-before-serializing-shared-state/SKILL.md"
+  },
+  {
+    "name": "principle-sequence-verifiable-units",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/principle-sequence-verifiable-units/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/principle-sequence-verifiable-units/SKILL.md"
+  },
+  {
+    "name": "principle-subtract-before-you-add",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/principle-subtract-before-you-add/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/principle-subtract-before-you-add/SKILL.md"
+  },
+  {
+    "name": "principle-test-behavior-not-implementation",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/principle-test-behavior-not-implementation/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/principle-test-behavior-not-implementation/SKILL.md"
+  },
+  {
+    "name": "principle-type-system-discipline",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/principle-type-system-discipline/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/principle-type-system-discipline/SKILL.md"
+  },
+  {
+    "name": "recall",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/recall/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/recall/SKILL.md"
+  },
+  {
+    "name": "reflect",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/reflect/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/reflect/SKILL.md"
+  },
+  {
+    "name": "reframe",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/reframe/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/reframe/SKILL.md"
+  },
+  {
+    "name": "setup-pstack",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/setup-pstack/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/setup-pstack/SKILL.md"
+  },
+  {
+    "name": "sharpen",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/sharpen/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/sharpen/SKILL.md"
+  },
+  {
+    "name": "show-me-your-work",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/show-me-your-work/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/show-me-your-work/SKILL.md"
+  },
+  {
+    "name": "statechart",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/statechart/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/statechart/SKILL.md"
+  },
+  {
+    "name": "swarm",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/swarm/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/swarm/SKILL.md"
+  },
+  {
+    "name": "tdd",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/tdd/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/tdd/SKILL.md"
+  },
+  {
+    "name": "teach",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/teach/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/teach/SKILL.md"
+  },
+  {
+    "name": "technical-writing",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/technical-writing/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/technical-writing/SKILL.md"
+  },
+  {
+    "name": "typescript-best-practices",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/typescript-best-practices/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/typescript-best-practices/SKILL.md"
+  },
+  {
+    "name": "unslop",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/unslop/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/unslop/SKILL.md"
+  },
+  {
+    "name": "why",
+    "repository": "cursor/plugins",
+    "ref": "572c11662fb2a377c3704d21a73bd0ab1034459f",
+    "path": "pstack/skills/why/SKILL.md",
+    "url": "https://github.com/cursor/plugins/blob/572c11662fb2a377c3704d21a73bd0ab1034459f/pstack/skills/why/SKILL.md"
+  },
+  {
+    "name": "architect",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/architect/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/architect/SKILL.md"
+  },
+  {
+    "name": "arena",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/arena/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/arena/SKILL.md"
+  },
+  {
+    "name": "automate-me",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/automate-me/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/automate-me/SKILL.md"
+  },
+  {
+    "name": "babysit",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/babysit/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/babysit/SKILL.md"
+  },
+  {
+    "name": "benchmark-checklist",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/benchmark-checklist/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/benchmark-checklist/SKILL.md"
+  },
+  {
+    "name": "blast-radius",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/blast-radius/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/blast-radius/SKILL.md"
+  },
+  {
+    "name": "bro",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/bro/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/bro/SKILL.md"
+  },
+  {
+    "name": "correct",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/correct/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/correct/SKILL.md"
+  },
+  {
+    "name": "create-formal-verification-skill",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/create-formal-verification-skill/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/create-formal-verification-skill/SKILL.md"
+  },
+  {
+    "name": "create-verification-skill",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/create-verification-skill/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/create-verification-skill/SKILL.md"
+  },
+  {
+    "name": "deslop",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/deslop/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/deslop/SKILL.md"
+  },
+  {
+    "name": "figure-it-out",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/figure-it-out/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/figure-it-out/SKILL.md"
+  },
+  {
+    "name": "fix-ci",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/fix-ci/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/fix-ci/SKILL.md"
+  },
+  {
+    "name": "fix-merge-conflicts",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/fix-merge-conflicts/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/fix-merge-conflicts/SKILL.md"
+  },
+  {
+    "name": "get-pr-comments",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/get-pr-comments/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/get-pr-comments/SKILL.md"
+  },
+  {
+    "name": "how",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/how/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/how/SKILL.md"
+  },
+  {
+    "name": "in-your-own-words",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/in-your-own-words/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/in-your-own-words/SKILL.md"
+  },
+  {
+    "name": "interrogate",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/interrogate/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/interrogate/SKILL.md"
+  },
+  {
+    "name": "ketchup-video",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/ketchup-video/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/ketchup-video/SKILL.md"
+  },
+  {
+    "name": "ketchup",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/ketchup/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/ketchup/SKILL.md"
+  },
+  {
+    "name": "maintain-formal-verification-skill",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/maintain-formal-verification-skill/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/maintain-formal-verification-skill/SKILL.md"
+  },
+  {
+    "name": "maintain-verification-skill",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/maintain-verification-skill/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/maintain-verification-skill/SKILL.md"
+  },
+  {
+    "name": "make-pr-easy-to-review",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/make-pr-easy-to-review/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/make-pr-easy-to-review/SKILL.md"
+  },
+  {
+    "name": "no-comments",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/no-comments/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/no-comments/SKILL.md"
+  },
+  {
+    "name": "poteto-help",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/poteto-help/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/poteto-help/SKILL.md"
+  },
+  {
+    "name": "poteto-mode",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/poteto-mode/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/poteto-mode/SKILL.md"
+  },
+  {
+    "name": "principle-attack-the-premise",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/principle-attack-the-premise/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/principle-attack-the-premise/SKILL.md"
+  },
+  {
+    "name": "principle-boundary-discipline",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/principle-boundary-discipline/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/principle-boundary-discipline/SKILL.md"
+  },
+  {
+    "name": "principle-build-the-lever",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/principle-build-the-lever/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/principle-build-the-lever/SKILL.md"
+  },
+  {
+    "name": "principle-encode-lessons-in-structure",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/principle-encode-lessons-in-structure/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/principle-encode-lessons-in-structure/SKILL.md"
+  },
+  {
+    "name": "principle-exhaust-the-design-space",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/principle-exhaust-the-design-space/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/principle-exhaust-the-design-space/SKILL.md"
+  },
+  {
+    "name": "principle-experience-first",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/principle-experience-first/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/principle-experience-first/SKILL.md"
+  },
+  {
+    "name": "principle-explain-the-number",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/principle-explain-the-number/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/principle-explain-the-number/SKILL.md"
+  },
+  {
+    "name": "principle-fix-root-causes",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/principle-fix-root-causes/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/principle-fix-root-causes/SKILL.md"
+  },
+  {
+    "name": "principle-foundational-thinking",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/principle-foundational-thinking/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/principle-foundational-thinking/SKILL.md"
+  },
+  {
+    "name": "principle-guard-the-context-window",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/principle-guard-the-context-window/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/principle-guard-the-context-window/SKILL.md"
+  },
+  {
+    "name": "principle-laziness-protocol",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/principle-laziness-protocol/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/principle-laziness-protocol/SKILL.md"
+  },
+  {
+    "name": "principle-make-operations-idempotent",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/principle-make-operations-idempotent/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/principle-make-operations-idempotent/SKILL.md"
+  },
+  {
+    "name": "principle-migrate-callers-then-delete-legacy-apis",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md"
+  },
+  {
+    "name": "principle-minimize-reader-load",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/principle-minimize-reader-load/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/principle-minimize-reader-load/SKILL.md"
+  },
+  {
+    "name": "principle-model-the-domain",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/principle-model-the-domain/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/principle-model-the-domain/SKILL.md"
+  },
+  {
+    "name": "principle-never-block-on-the-human",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/principle-never-block-on-the-human/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/principle-never-block-on-the-human/SKILL.md"
+  },
+  {
+    "name": "principle-outcome-oriented-execution",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/principle-outcome-oriented-execution/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/principle-outcome-oriented-execution/SKILL.md"
+  },
+  {
+    "name": "principle-prove-it-works",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/principle-prove-it-works/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/principle-prove-it-works/SKILL.md"
+  },
+  {
+    "name": "principle-redesign-from-first-principles",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/principle-redesign-from-first-principles/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/principle-redesign-from-first-principles/SKILL.md"
+  },
+  {
+    "name": "principle-separate-before-serializing-shared-state",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/principle-separate-before-serializing-shared-state/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/principle-separate-before-serializing-shared-state/SKILL.md"
+  },
+  {
+    "name": "principle-sequence-verifiable-units",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/principle-sequence-verifiable-units/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/principle-sequence-verifiable-units/SKILL.md"
+  },
+  {
+    "name": "principle-subtract-before-you-add",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/principle-subtract-before-you-add/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/principle-subtract-before-you-add/SKILL.md"
+  },
+  {
+    "name": "principle-test-behavior-not-implementation",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/principle-test-behavior-not-implementation/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/principle-test-behavior-not-implementation/SKILL.md"
+  },
+  {
+    "name": "principle-type-system-discipline",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/principle-type-system-discipline/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/principle-type-system-discipline/SKILL.md"
+  },
+  {
+    "name": "recall",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/recall/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/recall/SKILL.md"
+  },
+  {
+    "name": "reflect",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/reflect/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/reflect/SKILL.md"
+  },
+  {
+    "name": "reframe",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/reframe/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/reframe/SKILL.md"
+  },
+  {
+    "name": "setup-pstack",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/setup-pstack/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/setup-pstack/SKILL.md"
+  },
+  {
+    "name": "sharpen",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/sharpen/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/sharpen/SKILL.md"
+  },
+  {
+    "name": "show-me-your-work",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/show-me-your-work/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/show-me-your-work/SKILL.md"
+  },
+  {
+    "name": "statechart",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/statechart/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/statechart/SKILL.md"
+  },
+  {
+    "name": "swarm",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/swarm/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/swarm/SKILL.md"
+  },
+  {
+    "name": "tdd",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/tdd/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/tdd/SKILL.md"
+  },
+  {
+    "name": "teach",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/teach/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/teach/SKILL.md"
+  },
+  {
+    "name": "technical-writing",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/technical-writing/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/technical-writing/SKILL.md"
+  },
+  {
+    "name": "thermo-nuclear-code-quality-review",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/thermo-nuclear-code-quality-review/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/thermo-nuclear-code-quality-review/SKILL.md"
+  },
+  {
+    "name": "typescript-best-practices",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/typescript-best-practices/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/typescript-best-practices/SKILL.md"
+  },
+  {
+    "name": "unslop",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/unslop/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/unslop/SKILL.md"
+  },
+  {
+    "name": "what-did-i-get-done",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/what-did-i-get-done/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/what-did-i-get-done/SKILL.md"
+  },
+  {
+    "name": "why",
+    "repository": "ericlitman/open-pstack",
+    "ref": "7e15f0fd2abed79d0161813eafdce5b42f08a8b9",
+    "path": "plugins/pstack/skills/why/SKILL.md",
+    "url": "https://github.com/ericlitman/open-pstack/blob/7e15f0fd2abed79d0161813eafdce5b42f08a8b9/plugins/pstack/skills/why/SKILL.md"
+  },
+  {
+    "name": "brainstorming",
+    "repository": "obra/superpowers",
+    "ref": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "path": "skills/brainstorming/SKILL.md",
+    "url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/brainstorming/SKILL.md"
+  },
+  {
+    "name": "diagnosing-superpowers",
+    "repository": "obra/superpowers",
+    "ref": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "path": "skills/diagnosing-superpowers/SKILL.md",
+    "url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/diagnosing-superpowers/SKILL.md"
+  },
+  {
+    "name": "dispatching-parallel-agents",
+    "repository": "obra/superpowers",
+    "ref": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "path": "skills/dispatching-parallel-agents/SKILL.md",
+    "url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/dispatching-parallel-agents/SKILL.md"
+  },
+  {
+    "name": "executing-plans",
+    "repository": "obra/superpowers",
+    "ref": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "path": "skills/executing-plans/SKILL.md",
+    "url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/executing-plans/SKILL.md"
+  },
+  {
+    "name": "finishing-a-development-branch",
+    "repository": "obra/superpowers",
+    "ref": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "path": "skills/finishing-a-development-branch/SKILL.md",
+    "url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/finishing-a-development-branch/SKILL.md"
+  },
+  {
+    "name": "receiving-code-review",
+    "repository": "obra/superpowers",
+    "ref": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "path": "skills/receiving-code-review/SKILL.md",
+    "url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/receiving-code-review/SKILL.md"
+  },
+  {
+    "name": "requesting-code-review",
+    "repository": "obra/superpowers",
+    "ref": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "path": "skills/requesting-code-review/SKILL.md",
+    "url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/requesting-code-review/SKILL.md"
+  },
+  {
+    "name": "subagent-driven-development",
+    "repository": "obra/superpowers",
+    "ref": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "path": "skills/subagent-driven-development/SKILL.md",
+    "url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/subagent-driven-development/SKILL.md"
+  },
+  {
+    "name": "systematic-debugging",
+    "repository": "obra/superpowers",
+    "ref": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "path": "skills/systematic-debugging/SKILL.md",
+    "url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/systematic-debugging/SKILL.md"
+  },
+  {
+    "name": "test-driven-development",
+    "repository": "obra/superpowers",
+    "ref": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "path": "skills/test-driven-development/SKILL.md",
+    "url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/test-driven-development/SKILL.md"
+  },
+  {
+    "name": "using-git-worktrees",
+    "repository": "obra/superpowers",
+    "ref": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "path": "skills/using-git-worktrees/SKILL.md",
+    "url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/using-git-worktrees/SKILL.md"
+  },
+  {
+    "name": "using-superpowers",
+    "repository": "obra/superpowers",
+    "ref": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "path": "skills/using-superpowers/SKILL.md",
+    "url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/using-superpowers/SKILL.md"
+  },
+  {
+    "name": "verification-before-completion",
+    "repository": "obra/superpowers",
+    "ref": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "path": "skills/verification-before-completion/SKILL.md",
+    "url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/verification-before-completion/SKILL.md"
+  },
+  {
+    "name": "writing-plans",
+    "repository": "obra/superpowers",
+    "ref": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "path": "skills/writing-plans/SKILL.md",
+    "url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/writing-plans/SKILL.md"
+  },
+  {
+    "name": "writing-skills",
+    "repository": "obra/superpowers",
+    "ref": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "path": "skills/writing-skills/SKILL.md",
+    "url": "https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/writing-skills/SKILL.md"
+  },
+  {
+    "name": "agents-sdk",
+    "repository": "cloudflare/skills",
+    "ref": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "path": "skills/agents-sdk/SKILL.md",
+    "url": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/agents-sdk/SKILL.md"
+  },
+  {
+    "name": "artifacts",
+    "repository": "cloudflare/skills",
+    "ref": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "path": "skills/artifacts/SKILL.md",
+    "url": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/artifacts/SKILL.md"
+  },
+  {
+    "name": "basin",
+    "repository": "cloudflare/skills",
+    "ref": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "path": "skills/basin/SKILL.md",
+    "url": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/basin/SKILL.md"
+  },
+  {
+    "name": "cf-cli",
+    "repository": "cloudflare/skills",
+    "ref": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "path": "skills/cf-cli/SKILL.md",
+    "url": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/cf-cli/SKILL.md"
+  },
+  {
+    "name": "cloudflare-app-bootstrap",
+    "repository": "cloudflare/skills",
+    "ref": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "path": "skills/cloudflare-app-bootstrap/SKILL.md",
+    "url": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/cloudflare-app-bootstrap/SKILL.md"
+  },
+  {
+    "name": "cloudflare-email-service",
+    "repository": "cloudflare/skills",
+    "ref": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "path": "skills/cloudflare-email-service/SKILL.md",
+    "url": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/cloudflare-email-service/SKILL.md"
+  },
+  {
+    "name": "cloudflare-one-migrations",
+    "repository": "cloudflare/skills",
+    "ref": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "path": "skills/cloudflare-one-migrations/SKILL.md",
+    "url": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/cloudflare-one-migrations/SKILL.md"
+  },
+  {
+    "name": "cloudflare-one",
+    "repository": "cloudflare/skills",
+    "ref": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "path": "skills/cloudflare-one/SKILL.md",
+    "url": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/cloudflare-one/SKILL.md"
+  },
+  {
+    "name": "cloudflare",
+    "repository": "cloudflare/skills",
+    "ref": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "path": "skills/cloudflare/SKILL.md",
+    "url": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/cloudflare/SKILL.md"
+  },
+  {
+    "name": "durable-objects",
+    "repository": "cloudflare/skills",
+    "ref": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "path": "skills/durable-objects/SKILL.md",
+    "url": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/durable-objects/SKILL.md"
+  },
+  {
+    "name": "flagship",
+    "repository": "cloudflare/skills",
+    "ref": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "path": "skills/flagship/SKILL.md",
+    "url": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/flagship/SKILL.md"
+  },
+  {
+    "name": "frameworks-on-cloudflare",
+    "repository": "cloudflare/skills",
+    "ref": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "path": "skills/frameworks-on-cloudflare/SKILL.md",
+    "url": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/frameworks-on-cloudflare/SKILL.md"
+  },
+  {
+    "name": "gateway-workers",
+    "repository": "cloudflare/skills",
+    "ref": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "path": "skills/gateway-workers/SKILL.md",
+    "url": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/gateway-workers/SKILL.md"
+  },
+  {
+    "name": "k2",
+    "repository": "cloudflare/skills",
+    "ref": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "path": "skills/k2/SKILL.md",
+    "url": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/k2/SKILL.md"
+  },
+  {
+    "name": "nextjs-on-cloudflare",
+    "repository": "cloudflare/skills",
+    "ref": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "path": "skills/nextjs-on-cloudflare/SKILL.md",
+    "url": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/nextjs-on-cloudflare/SKILL.md"
+  },
+  {
+    "name": "programmable-flow-protection",
+    "repository": "cloudflare/skills",
+    "ref": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "path": "skills/programmable-flow-protection/SKILL.md",
+    "url": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/programmable-flow-protection/SKILL.md"
+  },
+  {
+    "name": "sandbox-migrate-to-next",
+    "repository": "cloudflare/skills",
+    "ref": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "path": "skills/sandbox-migrate-to-next/SKILL.md",
+    "url": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/sandbox-migrate-to-next/SKILL.md"
+  },
+  {
+    "name": "sandbox-next",
+    "repository": "cloudflare/skills",
+    "ref": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "path": "skills/sandbox-next/SKILL.md",
+    "url": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/sandbox-next/SKILL.md"
+  },
+  {
+    "name": "sandbox-stable",
+    "repository": "cloudflare/skills",
+    "ref": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "path": "skills/sandbox-stable/SKILL.md",
+    "url": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/sandbox-stable/SKILL.md"
+  },
+  {
+    "name": "turnstile-spin",
+    "repository": "cloudflare/skills",
+    "ref": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "path": "skills/turnstile-spin/SKILL.md",
+    "url": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/turnstile-spin/SKILL.md"
+  },
+  {
+    "name": "web-perf",
+    "repository": "cloudflare/skills",
+    "ref": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "path": "skills/web-perf/SKILL.md",
+    "url": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/web-perf/SKILL.md"
+  },
+  {
+    "name": "workers-best-practices",
+    "repository": "cloudflare/skills",
+    "ref": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "path": "skills/workers-best-practices/SKILL.md",
+    "url": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/workers-best-practices/SKILL.md"
+  },
+  {
+    "name": "workers-development",
+    "repository": "cloudflare/skills",
+    "ref": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "path": "skills/workers-development/SKILL.md",
+    "url": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/workers-development/SKILL.md"
+  },
+  {
+    "name": "workers-profiling",
+    "repository": "cloudflare/skills",
+    "ref": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "path": "skills/workers-profiling/SKILL.md",
+    "url": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/workers-profiling/SKILL.md"
+  },
+  {
+    "name": "wrangler",
+    "repository": "cloudflare/skills",
+    "ref": "632f781b4a1f889050af7dbf70e83375135ba1ad",
+    "path": "skills/wrangler/SKILL.md",
+    "url": "https://github.com/cloudflare/skills/blob/632f781b4a1f889050af7dbf70e83375135ba1ad/skills/wrangler/SKILL.md"
+  },
+  {
+    "name": "codex-cli-runtime",
+    "repository": "openai/codex-plugin-cc",
+    "ref": "db52e28f4d9ded852ab3942cea316258ae4ef346",
+    "path": "plugins/codex/skills/codex-cli-runtime/SKILL.md",
+    "url": "https://github.com/openai/codex-plugin-cc/blob/db52e28f4d9ded852ab3942cea316258ae4ef346/plugins/codex/skills/codex-cli-runtime/SKILL.md"
+  },
+  {
+    "name": "codex-result-handling",
+    "repository": "openai/codex-plugin-cc",
+    "ref": "db52e28f4d9ded852ab3942cea316258ae4ef346",
+    "path": "plugins/codex/skills/codex-result-handling/SKILL.md",
+    "url": "https://github.com/openai/codex-plugin-cc/blob/db52e28f4d9ded852ab3942cea316258ae4ef346/plugins/codex/skills/codex-result-handling/SKILL.md"
+  },
+  {
+    "name": "gpt-5-4-prompting",
+    "repository": "openai/codex-plugin-cc",
+    "ref": "db52e28f4d9ded852ab3942cea316258ae4ef346",
+    "path": "plugins/codex/skills/gpt-5-4-prompting/SKILL.md",
+    "url": "https://github.com/openai/codex-plugin-cc/blob/db52e28f4d9ded852ab3942cea316258ae4ef346/plugins/codex/skills/gpt-5-4-prompting/SKILL.md"
+  }
+]

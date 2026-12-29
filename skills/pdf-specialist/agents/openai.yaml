@@ -1,0 +1,6 @@
+interface:
+  display_name: "Specialized PDF Extraction"
+  short_description: "Recover equations, notes, tables, and scanned text"
+  default_prompt: "Use $pdf-specialist to recover the content missing from this PDF extraction."
+policy:
+  allow_implicit_invocation: true

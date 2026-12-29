@@ -1,0 +1,3 @@
+interface:
+  display_name: "GitHub Analysis Report Delivery"
+  short_description: "Publish working report links and verified GitHub downloads"

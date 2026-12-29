@@ -1,0 +1,6 @@
+interface:
+  display_name: "Focused Troubleshooting"
+  short_description: "Explicit coaching for persistent troubleshooting"
+  default_prompt: "Use $pua-focus to work through this blocker and verify the requested outcome."
+policy:
+  allow_implicit_invocation: false

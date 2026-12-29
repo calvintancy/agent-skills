@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Swarm"
+  short_description: "Explore distinct prototypes in one local preview"
+  default_prompt: "Use $design-swarm to explore five distinct designs for this workflow and put the working prototypes in a local switcher."

@@ -1,0 +1,16 @@
+{
+  "name": "calvintancy",
+  "owner": {
+    "name": "calvintancy"
+  },
+  "plugins": [
+    {
+      "name": "calvin-skills",
+      "source": "./",
+      "description": "Install all six swarm workflows and the full collection of agent skills."
+    }
+  ],
+  "metadata": {
+    "description": "Portable AI agent skills for engineering, design and empirical research."
+  }
+}

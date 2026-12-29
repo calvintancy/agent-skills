@@ -1,0 +1,4 @@
+interface:
+  display_name: "App Swarm"
+  short_description: "Compare app workflows and replay failed journeys"
+  default_prompt: "Use $app-swarm to test this app’s main workflow, reproduce failures and verify the best improvement."

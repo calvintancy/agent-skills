@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mutation Swarm"
+  short_description: "Find bugs that slip past a passing test suite"
+  default_prompt: "Use $mutation-swarm to check which realistic mistakes the tests miss and add focused tests for confirmed gaps."

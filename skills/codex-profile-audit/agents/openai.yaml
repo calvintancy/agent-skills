@@ -1,0 +1,6 @@
+interface:
+  display_name: "Codex Profile Audit"
+  short_description: "Audit and update managed Codex profile policy"
+  default_prompt: "Use $codex-profile-audit to audit the selected Codex profiles and report any policy drift."
+policy:
+  allow_implicit_invocation: true

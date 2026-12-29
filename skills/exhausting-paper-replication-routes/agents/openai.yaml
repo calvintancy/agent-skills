@@ -1,0 +1,4 @@
+interface:
+  display_name: "Exhaust Paper Replication Routes"
+  short_description: "Prevent premature paper-replication closure"
+  default_prompt: "Use $exhausting-paper-replication-routes to audit and complete this paper replication before making a terminal claim."

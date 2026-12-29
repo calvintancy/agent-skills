@@ -1,0 +1,3 @@
+interface:
+  display_name: "PyFixest Wald Inference"
+  short_description: "Audit explicit Wald restrictions and covariance inference"

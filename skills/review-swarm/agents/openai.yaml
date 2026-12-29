@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review Swarm"
+  short_description: "Test assumptions and compare simpler alternatives"
+  default_prompt: "Use $review-swarm to review this. Test the main use cases, challenge assumptions and recommend the smallest improvement supported by evidence."

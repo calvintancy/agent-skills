@@ -1,0 +1,632 @@
+[
+  {
+    "name": "app-swarm",
+    "category": "Swarm workflows",
+    "description": "Compare working app variants, stress-test user journeys and replay failures across interruptions, devices and input methods. Use for app workflow hardening. Skip general critiques, game testing and routine bug fixes.",
+    "path": "skills/app-swarm/SKILL.md"
+  },
+  {
+    "name": "design-swarm",
+    "category": "Swarm workflows",
+    "description": "Explore deliberately different visual or interaction designs with working prototypes in a local switcher. Use for creative alternatives before choosing a direction. Skip routine styling, workflow hardening and game balance.",
+    "path": "skills/design-swarm/SKILL.md"
+  },
+  {
+    "name": "game-swarm",
+    "category": "Swarm workflows",
+    "description": "Compare playable game variants, stress mechanics with seeded bots, test balance and verify frame budgets. Use for game playtesting and hardening. Skip general app tuning and ordinary debugging.",
+    "path": "skills/game-swarm/SKILL.md"
+  },
+  {
+    "name": "mutation-swarm",
+    "category": "Swarm workflows",
+    "description": "Test whether a passing suite detects plausible defects by making isolated single changes, replaying survivors and strengthening assertions. Use for mutation testing and test adequacy audits.",
+    "path": "skills/mutation-swarm/SKILL.md"
+  },
+  {
+    "name": "research-swarm",
+    "category": "Swarm workflows",
+    "description": "Independently reproduce an empirical estimate, trace discrepancies and test sensitivity to defensible research choices. Use for empirical replication and robustness across specifications. Skip general literature searches and ordinary code review.",
+    "path": "skills/research-swarm/SKILL.md"
+  },
+  {
+    "name": "review-swarm",
+    "category": "Swarm workflows",
+    "description": "Review a product, feature, system or workflow from multiple perspectives. Use for a critique of real use, failure modes and simpler alternatives. Skip routine diff review and single-bug debugging.",
+    "path": "skills/review-swarm/SKILL.md"
+  },
+  {
+    "name": "background-agent-instant-death-relaunch",
+    "category": "Agent workflows and evaluation",
+    "description": "Use when a background worker exits immediately with no substantive result and the assignment appears never to have started.",
+    "path": "skills/background-agent-instant-death-relaunch/SKILL.md"
+  },
+  {
+    "name": "claude-code-skill-update-audit",
+    "category": "Agent workflows and evaluation",
+    "description": "Use when reviewing Claude Code skill updates, missing descriptions, duplicate plugin scopes or unexpected configuration precedence.",
+    "path": "skills/claude-code-skill-update-audit/SKILL.md"
+  },
+  {
+    "name": "code-100x",
+    "category": "Agent workflows and evaluation",
+    "description": "Target a 100× speedup, cut code by half, turn past bug fixes into property tests, or prove or refute implicit invariants. Skip routine edits and ordinary debugging.",
+    "path": "skills/code-100x/SKILL.md"
+  },
+  {
+    "name": "codex-exec-web-search-research",
+    "category": "Agent workflows and evaluation",
+    "description": "Use for authorized web research through Codex exec or when checking whether search is available in a particular CLI environment.",
+    "path": "skills/codex-exec-web-search-research/SKILL.md"
+  },
+  {
+    "name": "codex-model-capacity-retry",
+    "category": "Agent workflows and evaluation",
+    "description": "Use when an agent reports 'Selected model is at capacity', an explicit model-capacity/admission error, or a capacity interruption after writing partial outputs. Safely retry or queue the same bounded task without corrupting evidence, oversubscribing lanes, crossing a usage floor, or misclassifying infrastructure trouble as a task failure.",
+    "path": "skills/codex-model-capacity-retry/SKILL.md"
+  },
+  {
+    "name": "codex-profile-audit",
+    "category": "Agent workflows and evaluation",
+    "description": "Review Codex profile policy, installed skills, plugin hooks and model routing against a user-approved baseline.",
+    "path": "skills/codex-profile-audit/SKILL.md"
+  },
+  {
+    "name": "codex-weekly-limit-guard",
+    "category": "Agent workflows and evaluation",
+    "description": "Check the local Codex weekly allowance when the user requests a quota reserve for a long-running task.",
+    "path": "skills/codex-weekly-limit-guard/SKILL.md"
+  },
+  {
+    "name": "nested-subagent-message-routing",
+    "category": "Agent workflows and evaluation",
+    "description": "Use when a worker report reaches the wrong coordinator or a dependent task is waiting for an internal handoff.",
+    "path": "skills/nested-subagent-message-routing/SKILL.md"
+  },
+  {
+    "name": "openclaw-chatgpt-account-switch",
+    "category": "Agent workflows and evaluation",
+    "description": "Use when an authorized account change in OpenClaw appears saved but a running service or existing session still uses the previous selection.",
+    "path": "skills/openclaw-chatgpt-account-switch/SKILL.md"
+  },
+  {
+    "name": "openclaw-safe-update",
+    "category": "Agent workflows and evaluation",
+    "description": "Use when reviewing or applying an authorized OpenClaw upgrade involving a gateway, plugins or an external runtime.",
+    "path": "skills/openclaw-safe-update/SKILL.md"
+  },
+  {
+    "name": "parallel-reviewers-private-copies",
+    "category": "Agent workflows and evaluation",
+    "description": "Use when authorized reviewers need separate writable workspaces and a shared limit on expensive local computations.",
+    "path": "skills/parallel-reviewers-private-copies/SKILL.md"
+  },
+  {
+    "name": "pipeline-handoff",
+    "category": "Agent workflows and evaluation",
+    "description": "Use on explicit request to make a multistep analysis reproducible, verify its outputs and prepare a concise handoff.",
+    "path": "skills/pipeline-handoff/SKILL.md"
+  },
+  {
+    "name": "pstack-external-runner-gotchas",
+    "category": "Agent workflows and evaluation",
+    "description": "Use when an Open Pstack runner fails to start, a requested model is unavailable or a required check cannot run in its environment.",
+    "path": "skills/pstack-external-runner-gotchas/SKILL.md"
+  },
+  {
+    "name": "pua-focus",
+    "category": "Agent workflows and evaluation",
+    "description": "Focused troubleshooting coaching when explicitly requested as pua-focus or PUA mode.",
+    "path": "skills/pua-focus/SKILL.md"
+  },
+  {
+    "name": "skill-lab",
+    "category": "Agent workflows and evaluation",
+    "description": "Measure whether an agent skill or instruction improves outcomes using matched tasks, isolated runs and blinded scoring. Use for skill evaluations and comparisons. Skip ordinary skill authoring and profile checks.",
+    "path": "skills/skill-lab/SKILL.md"
+  },
+  {
+    "name": "aea-referee",
+    "category": "Empirical research and replication",
+    "description": "Review an empirical economics manuscript, research design or revision. Evaluate identification, measurement, inference, reproducibility and whether the evidence supports the claims.",
+    "path": "skills/aea-referee/SKILL.md"
+  },
+  {
+    "name": "audit-the-claim-layer",
+    "category": "Empirical research and replication",
+    "description": "Audit statements in reports, documentation or research summaries against their underlying evidence. Use when a conclusion may exceed the scope of a check or reuse stale results.",
+    "path": "skills/audit-the-claim-layer/SKILL.md"
+  },
+  {
+    "name": "econ-verify",
+    "category": "Empirical research and replication",
+    "description": "Check empirical Python pipelines for silent failures in panel construction, estimation, resampling and output comparisons. Includes a static checker, runtime checks, simulated examples and regression tests.",
+    "path": "skills/econ-verify/SKILL.md"
+  },
+  {
+    "name": "event-date-dataset-evidence-grading",
+    "category": "Empirical research and replication",
+    "description": "Build or review a dataset of dated events when sources disagree, milestones have several meanings or dates are known only within intervals.",
+    "path": "skills/event-date-dataset-evidence-grading/SKILL.md"
+  },
+  {
+    "name": "exhausting-paper-replication-routes",
+    "category": "Empirical research and replication",
+    "description": "Assess whether a paper replication is complete, diagnose failed execution paths and distinguish verification of saved results from independent or original-source reproduction.",
+    "path": "skills/exhausting-paper-replication-routes/SKILL.md"
+  },
+  {
+    "name": "matlab-to-numpy-replication-port-traps",
+    "category": "Empirical research and replication",
+    "description": "Port a numerical workflow from MATLAB to NumPy or SciPy and isolate discrepancies in file loading, array semantics, linear algebra, solvers or random draws.",
+    "path": "skills/matlab-to-numpy-replication-port-traps/SKILL.md"
+  },
+  {
+    "name": "numpy-accelerate-errstate-spurious-fpe",
+    "category": "Empirical research and replication",
+    "description": "Diagnose unexpected NumPy floating-point warnings or exceptions during matrix operations on Apple Accelerate. Compare numerical results and alternate execution paths before changing error handling.",
+    "path": "skills/numpy-accelerate-errstate-spurious-fpe/SKILL.md"
+  },
+  {
+    "name": "octave-as-matlab-substitute-traps",
+    "category": "Empirical research and replication",
+    "description": "Evaluate whether GNU Octave can run a MATLAB workflow faithfully. Use when parsing, class behavior, numeric options or file interchange could alter a replication.",
+    "path": "skills/octave-as-matlab-substitute-traps/SKILL.md"
+  },
+  {
+    "name": "panel-pipeline-parity",
+    "category": "Empirical research and replication",
+    "description": "Audit pandas and Polars panel joins, lags, grouping and partitioned execution for semantic parity during migration or scaling.",
+    "path": "skills/panel-pipeline-parity/SKILL.md"
+  },
+  {
+    "name": "printed-value-object-enumeration",
+    "category": "Empirical research and replication",
+    "description": "Reconcile a reported value with source data, saved objects or code when several documented definitions or versions might explain a mismatch.",
+    "path": "skills/printed-value-object-enumeration/SKILL.md"
+  },
+  {
+    "name": "prove-pipeline-rebuild-byte-identical",
+    "category": "Empirical research and replication",
+    "description": "Verify whether a pipeline rebuilds the complete output set byte for byte. Use to isolate hidden inputs, stale artifacts, nondeterministic serialization and genuine value changes.",
+    "path": "skills/prove-pipeline-rebuild-byte-identical/SKILL.md"
+  },
+  {
+    "name": "pyfixest-wald-inference",
+    "category": "Empirical research and replication",
+    "description": "Specify and verify Wald tests in PyFixest. Use for linear contrasts, interactions, custom covariance matrices, rank failures or disagreements about reference distributions.",
+    "path": "skills/pyfixest-wald-inference/SKILL.md"
+  },
+  {
+    "name": "rehearse-one-time-real-run",
+    "category": "Empirical research and replication",
+    "description": "Rehearse a restricted or one-time analysis before accessing held-out outcomes. Validate the frozen workflow, failure handling, restart behavior, independent checks and correction process.",
+    "path": "skills/rehearse-one-time-real-run/SKILL.md"
+  },
+  {
+    "name": "replication-package-ships-its-own-outputs",
+    "category": "Empirical research and replication",
+    "description": "Inspect a replication archive for stored intermediates and results. Use them to verify transcriptions, test a port and distinguish saved-output agreement from fresh computation.",
+    "path": "skills/replication-package-ships-its-own-outputs/SKILL.md"
+  },
+  {
+    "name": "replication-route-finalization",
+    "category": "Empirical research and replication",
+    "description": "Verify a completed replication workflow before integrating it into a shared analysis. Check reruns, dependencies, target coverage, clean execution and evidence consistency.",
+    "path": "skills/replication-route-finalization/SKILL.md"
+  },
+  {
+    "name": "rounding-envelope-benchmark-tolerances",
+    "category": "Empirical research and replication",
+    "description": "Assess benchmark discrepancies caused by fixed-precision published inputs. Use when failures cluster around small denominators or sums of rounded cells, while preserving the original validation gate.",
+    "path": "skills/rounding-envelope-benchmark-tolerances/SKILL.md"
+  },
+  {
+    "name": "spatial-feature-audit",
+    "category": "Empirical research and replication",
+    "description": "Audit a distance, proximity or coverage variable derived from spatial data. Use when geocoding, point matching, historical availability or coordinate systems could change an analysis.",
+    "path": "skills/spatial-feature-audit/SKILL.md"
+  },
+  {
+    "name": "stata-batch-replication-gotchas",
+    "category": "Empirical research and replication",
+    "description": "Diagnose headless Stata execution failures and compare batch estimation with another implementation. Use for missing dependencies, Mata parsing, matrix limits or misleading process status.",
+    "path": "skills/stata-batch-replication-gotchas/SKILL.md"
+  },
+  {
+    "name": "superseded-data-product-compatibility",
+    "category": "Empirical research and replication",
+    "description": "Determine whether a successor dataset, API or release satisfies the exact fields, keys and definitions used by an existing pipeline.",
+    "path": "skills/superseded-data-product-compatibility/SKILL.md"
+  },
+  {
+    "name": "address-geocoding-quality",
+    "category": "Maps and spatial data",
+    "description": "Resolve incomplete or conflicting addresses with approved reference data and report location precision, uncertainty and unmatched records.",
+    "path": "skills/address-geocoding-quality/SKILL.md"
+  },
+  {
+    "name": "augment-osm-pbf-with-external-lines",
+    "category": "Maps and spatial data",
+    "description": "Insert external line features into a local OpenStreetMap PBF extract with pyosmium. Preserve object order, node references and the intended meaning of closed ways.",
+    "path": "skills/augment-osm-pbf-with-external-lines/SKILL.md"
+  },
+  {
+    "name": "graph-component-bridging-candidates",
+    "category": "Maps and spatial data",
+    "description": "Find low-cost paths between disconnected graph components and rank additions by marginal benefit. Use when nearest-source searches miss alternatives or candidate rankings change after each addition.",
+    "path": "skills/graph-component-bridging-candidates/SKILL.md"
+  },
+  {
+    "name": "leaflet-boundary-mask",
+    "category": "Maps and spatial data",
+    "description": "Dim areas outside a polygon in Leaflet. Handle interior holes, disconnected shapes, map bounds and interactions across view changes.",
+    "path": "skills/leaflet-boundary-mask/SKILL.md"
+  },
+  {
+    "name": "leaflet-react-strictmode-vanishing-layers",
+    "category": "Maps and spatial data",
+    "description": "Diagnose missing Leaflet layers after React development remounts. Check map ownership, effect cleanup, stale references and late asynchronous updates.",
+    "path": "skills/leaflet-react-strictmode-vanishing-layers/SKILL.md"
+  },
+  {
+    "name": "maplibre-single-file-offline-html",
+    "category": "Maps and spatial data",
+    "description": "Build a self-contained MapLibre GL JS page that opens offline. Package styles, workers, glyphs and data, then verify rendering with an empty cache.",
+    "path": "skills/maplibre-single-file-offline-html/SKILL.md"
+  },
+  {
+    "name": "merge-network-graphs",
+    "category": "Maps and spatial data",
+    "description": "Combine graphs from different sources while preserving connectivity, edge semantics and shortest-path behavior. Diagnose regressions caused by joins, duplicate edges and rounding.",
+    "path": "skills/merge-network-graphs/SKILL.md"
+  },
+  {
+    "name": "networkx-to-scipy-csr-migration",
+    "category": "Maps and spatial data",
+    "description": "Move weighted shortest-path calculations from NetworkX to SciPy sparse matrices and verify results, memory use and latency. Handle direction, parallel edges and dynamic endpoints.",
+    "path": "skills/networkx-to-scipy-csr-migration/SKILL.md"
+  },
+  {
+    "name": "overpass-api-silent-failures",
+    "category": "Maps and spatial data",
+    "description": "Validate OpenStreetMap Overpass JSON responses before caching or interpreting them. Identify incomplete results, misleading empty arrays and outdated snapshots.",
+    "path": "skills/overpass-api-silent-failures/SKILL.md"
+  },
+  {
+    "name": "routing-endpoint-validation",
+    "category": "Maps and spatial data",
+    "description": "Validate how routing endpoints attach to a network. Diagnose missing destinations, implausible distances, invalid connections and ambiguous nearest-target results.",
+    "path": "skills/routing-endpoint-validation/SKILL.md"
+  },
+  {
+    "name": "verify-place-records",
+    "category": "Maps and spatial data",
+    "description": "Review place records against independent sources. Check identity, location and time separately when listings, map markers or public imagery disagree.",
+    "path": "skills/verify-place-records/SKILL.md"
+  },
+  {
+    "name": "analyze-youtube-channel-without-video-access",
+    "category": "Documents, sources and public data",
+    "description": "Use when assessing a YouTube channel with only public metadata, descriptions or authorized transcripts available.",
+    "path": "skills/analyze-youtube-channel-without-video-access/SKILL.md"
+  },
+  {
+    "name": "anthropic-docs-verbatim-markdown-fetch",
+    "category": "Documents, sources and public data",
+    "description": "Use when a Claude documentation page appears truncated or summarized and you need to verify a setting, flag or exact term.",
+    "path": "skills/anthropic-docs-verbatim-markdown-fetch/SKILL.md"
+  },
+  {
+    "name": "bulk-indicator-crosswalks",
+    "category": "Documents, sources and public data",
+    "description": "Use when matching series across statistical catalogs, changing code lists or different release vintages.",
+    "path": "skills/bulk-indicator-crosswalks/SKILL.md"
+  },
+  {
+    "name": "chart-digitisation-occlusion-pitfalls",
+    "category": "Documents, sources and public data",
+    "description": "Use when reading values from plotted marks that overlap other series, annotations, legends or clipping boundaries.",
+    "path": "skills/chart-digitisation-occlusion-pitfalls/SKILL.md"
+  },
+  {
+    "name": "csv-data-package-correction-release",
+    "category": "Documents, sources and public data",
+    "description": "Use when a published tabular dataset needs a corrected release with reproducible differences and consistent metadata.",
+    "path": "skills/csv-data-package-correction-release/SKILL.md"
+  },
+  {
+    "name": "evidence-based-interpretation",
+    "category": "Documents, sources and public data",
+    "description": "Use when explaining a chart, table or observation and the audience needs to distinguish what was measured from possible interpretations.",
+    "path": "skills/evidence-based-interpretation/SKILL.md"
+  },
+  {
+    "name": "open-access-paper-version-hunt",
+    "category": "Documents, sources and public data",
+    "description": "Use when a citation is incomplete, an article has several revisions or the publisher page does not provide the full text.",
+    "path": "skills/open-access-paper-version-hunt/SKILL.md"
+  },
+  {
+    "name": "open-data-file-download",
+    "category": "Documents, sources and public data",
+    "description": "Use when a public data portal prepares exports asynchronously or returns a temporary download link.",
+    "path": "skills/open-data-file-download/SKILL.md"
+  },
+  {
+    "name": "pdf-specialist",
+    "category": "Documents, sources and public data",
+    "description": "Use for difficult PDF extraction involving equations, tables, footnotes, mixed scans or multi-column reading order.",
+    "path": "skills/pdf-specialist/SKILL.md"
+  },
+  {
+    "name": "pdf-table-numeral-corruption",
+    "category": "Documents, sources and public data",
+    "description": "Use when an extracted number could have a missing decimal, a substituted sign, an incorrect exponent or the wrong column.",
+    "path": "skills/pdf-table-numeral-corruption/SKILL.md"
+  },
+  {
+    "name": "pdf-table-overprinted-rows",
+    "category": "Documents, sources and public data",
+    "description": "Use when PDF table extraction merges nearby lines, interleaves cell text or drops records that still exist in the text layer.",
+    "path": "skills/pdf-table-overprinted-rows/SKILL.md"
+  },
+  {
+    "name": "public-aggregate-coverage",
+    "category": "Documents, sources and public data",
+    "description": "Use when a public composite indicator includes a restricted input and you need to establish which series are actually available.",
+    "path": "skills/public-aggregate-coverage/SKILL.md"
+  },
+  {
+    "name": "pxweb-api-ingestion-pitfalls",
+    "category": "Documents, sources and public data",
+    "description": "Use when querying a PxWeb endpoint, decoding JSON-stat observations or debugging empty or misaligned multidimensional tables.",
+    "path": "skills/pxweb-api-ingestion-pitfalls/SKILL.md"
+  },
+  {
+    "name": "sdmx-bulk-data",
+    "category": "Documents, sources and public data",
+    "description": "Use when downloading multidimensional statistics from an SDMX service or reconciling an API result with a bulk archive.",
+    "path": "skills/sdmx-bulk-data/SKILL.md"
+  },
+  {
+    "name": "statistical-table-json-api",
+    "category": "Documents, sources and public data",
+    "description": "Use when a statistical portal renders tables in a browser and its public API supplies nested rows, periods and metadata.",
+    "path": "skills/statistical-table-json-api/SKILL.md"
+  },
+  {
+    "name": "wayback-author-source-recovery",
+    "category": "Documents, sources and public data",
+    "description": "Use when a public citation or author page is missing and a dated web archive may preserve the source or its original link.",
+    "path": "skills/wayback-author-source-recovery/SKILL.md"
+  },
+  {
+    "name": "backtest-execution-resolution",
+    "category": "Backtesting and market data",
+    "description": "Assess historical order fills when signals and executions use different time resolutions, or when a price bar allows several possible event sequences.",
+    "path": "skills/backtest-execution-resolution/SKILL.md"
+  },
+  {
+    "name": "backtest-outcome-decomposition",
+    "category": "Backtesting and market data",
+    "description": "Explain why a historical simulation’s success rate and average payoff diverge. Use to separate sample changes, outcome rules, cost assumptions and uncertainty.",
+    "path": "skills/backtest-outcome-decomposition/SKILL.md"
+  },
+  {
+    "name": "backtest-timestamp-alignment",
+    "category": "Backtesting and market data",
+    "description": "Align event, availability, decision and execution timestamps in historical simulations. Use to diagnose look-ahead, timezone errors or ambiguous interval labels.",
+    "path": "skills/backtest-timestamp-alignment/SKILL.md"
+  },
+  {
+    "name": "validate-new-market-data-source",
+    "category": "Backtesting and market data",
+    "description": "Evaluate a market data feed before using it in research or historical simulations. Check field semantics, coverage, identity, time alignment and consistency against an independent source.",
+    "path": "skills/validate-new-market-data-source/SKILL.md"
+  },
+  {
+    "name": "apple-silicon-cpu-time-mach-ticks",
+    "category": "macOS and Swift",
+    "description": "Diagnose implausible CPU time or CPU percentages on macOS, especially when sampling Mach time counters on Apple silicon.",
+    "path": "skills/apple-silicon-cpu-time-mach-ticks/SKILL.md"
+  },
+  {
+    "name": "macos-app-release",
+    "category": "macOS and Swift",
+    "description": "Prepare, validate, publish or install a macOS app release. Use when checking version metadata, build provenance, signing or package integrity.",
+    "path": "skills/macos-app-release/SKILL.md"
+  },
+  {
+    "name": "macos-app-store-sandbox-api-probe",
+    "category": "macOS and Swift",
+    "description": "Test whether a macOS API works under App Sandbox by comparing disposable signed builds, including failures that occur before startup.",
+    "path": "skills/macos-app-store-sandbox-api-probe/SKILL.md"
+  },
+  {
+    "name": "macos-ax-enhanced-ui-window-moves",
+    "category": "macOS and Swift",
+    "description": "Diagnose delayed or intermediate window frames after macOS Accessibility writes. Use when a move appears to animate, stall or fail intermittently.",
+    "path": "skills/macos-ax-enhanced-ui-window-moves/SKILL.md"
+  },
+  {
+    "name": "macos-ax-window-snap-jumps-back",
+    "category": "macOS and Swift",
+    "description": "Diagnose macOS Accessibility window changes that reverse, miss their target or report success before the frame settles. Includes focused-window and write-order probes.",
+    "path": "skills/macos-ax-window-snap-jumps-back/SKILL.md"
+  },
+  {
+    "name": "macos-global-hotkey-conflict-audit",
+    "category": "macOS and Swift",
+    "description": "Investigate macOS global shortcut conflicts using system settings, temporary Carbon registration and Accessibility menu inspection.",
+    "path": "skills/macos-global-hotkey-conflict-audit/SKILL.md"
+  },
+  {
+    "name": "macos-launch-agent-blocked-after-app-replace",
+    "category": "macOS and Swift",
+    "description": "Diagnose a macOS LaunchAgent that stops starting after an app update, including OS_REASON_CODESIGNING, spawn failures and stale code requirements.",
+    "path": "skills/macos-launch-agent-blocked-after-app-replace/SKILL.md"
+  },
+  {
+    "name": "macos-menubar-app-misses-accessibility-grant",
+    "category": "macOS and Swift",
+    "description": "Diagnose a macOS menu bar or LSUIElement app that continues to report missing Accessibility trust after the user changes permission.",
+    "path": "skills/macos-menubar-app-misses-accessibility-grant/SKILL.md"
+  },
+  {
+    "name": "macos-menubar-popover-fit-short-screens",
+    "category": "macOS and Swift",
+    "description": "Size a macOS NSPopover for a status item on short or scaled displays. Use when content clips, the popover shifts sideways or controls fall off screen.",
+    "path": "skills/macos-menubar-popover-fit-short-screens/SKILL.md"
+  },
+  {
+    "name": "macos-stale-python-server",
+    "category": "macOS and Swift",
+    "description": "Investigate stale responses from a local Python development server on macOS after a restart. Check listening sockets, reloaders, port conflicts and caches.",
+    "path": "skills/macos-stale-python-server/SKILL.md"
+  },
+  {
+    "name": "macos-swiftui-popover-updates-while-closed",
+    "category": "macOS and Swift",
+    "description": "Investigate hidden SwiftUI layout, subscriptions or CPU use after an NSPopover closes. Use when idle work increases after a view has been shown.",
+    "path": "skills/macos-swiftui-popover-updates-while-closed/SKILL.md"
+  },
+  {
+    "name": "macos-tesseract-sandbox-tmp-read",
+    "category": "macOS and Swift",
+    "description": "Diagnose Tesseract or Leptonica read failures on macOS when an image exists in a temporary directory but the OCR process cannot open it.",
+    "path": "skills/macos-tesseract-sandbox-tmp-read/SKILL.md"
+  },
+  {
+    "name": "macos-tmp-cleaner-scratch-loss",
+    "category": "macOS and Swift",
+    "description": "Diagnose missing files in a macOS temporary directory and plan recovery. Use when an existing scratch directory is unexpectedly empty or incomplete.",
+    "path": "skills/macos-tmp-cleaner-scratch-loss/SKILL.md"
+  },
+  {
+    "name": "swift-test-without-xcode",
+    "category": "macOS and Swift",
+    "description": "Run Swift package checks with macOS Command Line Tools when SwiftPM cannot import Testing or XCTest. Includes a limited synchronous XCTest stand-in.",
+    "path": "skills/swift-test-without-xcode/SKILL.md"
+  },
+  {
+    "name": "swiftui-progressview-macos-tint-ignored",
+    "category": "macOS and Swift",
+    "description": "Diagnose an ignored tint on a macOS SwiftUI linear ProgressView and build an accessible determinate bar when custom rendering is needed.",
+    "path": "skills/swiftui-progressview-macos-tint-ignored/SKILL.md"
+  },
+  {
+    "name": "brand-rename-sweep-blind-spots",
+    "category": "Engineering and delivery",
+    "description": "Use when renaming a product across code, configuration, generated assets and public-facing text.",
+    "path": "skills/brand-rename-sweep-blind-spots/SKILL.md"
+  },
+  {
+    "name": "git-noninteractive-partial-staging",
+    "category": "Engineering and delivery",
+    "description": "Stage only some hunks of a file without git add -p (agent shells, CI, no TTY). Use when one file mixes changes for two commits, or interactive git flags are refused. Filters git diff -U0 into git apply --cached --unidiff-zero.",
+    "path": "skills/git-noninteractive-partial-staging/SKILL.md"
+  },
+  {
+    "name": "git-worktree-suite-red-missing-ignored-data",
+    "category": "Engineering and delivery",
+    "description": "Diagnose a test suite that fails in bulk inside a git worktree but passes in the main checkout. Use for many fixture or setup errors (FileNotFoundError on data/, KeyError on a path variable): git-ignored files don't exist in a worktree.",
+    "path": "skills/git-worktree-suite-red-missing-ignored-data/SKILL.md"
+  },
+  {
+    "name": "github-analysis-report-delivery",
+    "category": "Engineering and delivery",
+    "description": "Use when packaging a report for a GitHub release or fixing reader links between documentation, archives and rendered HTML.",
+    "path": "skills/github-analysis-report-delivery/SKILL.md"
+  },
+  {
+    "name": "github-first-push-large-file-audit",
+    "category": "Engineering and delivery",
+    "description": "Use before a first GitHub push or when the remote reports an oversized file absent from the current working tree.",
+    "path": "skills/github-first-push-large-file-audit/SKILL.md"
+  },
+  {
+    "name": "hidden-attribute-css-display-override",
+    "category": "Engineering and delivery",
+    "description": "Use when setting the HTML hidden attribute leaves a component visible because its CSS still sets display.",
+    "path": "skills/hidden-attribute-css-display-override/SKILL.md"
+  },
+  {
+    "name": "iana-tzdata-pre-standardization-lmt",
+    "category": "Engineering and delivery",
+    "description": "Use when an IANA time zone yields a surprising offset with minutes or seconds for a historical timestamp.",
+    "path": "skills/iana-tzdata-pre-standardization-lmt/SKILL.md"
+  },
+  {
+    "name": "mobile-horizontal-overflow-culprit",
+    "category": "Engineering and delivery",
+    "description": "Use when a page scrolls sideways on a narrow screen or the document is wider than the viewport.",
+    "path": "skills/mobile-horizontal-overflow-culprit/SKILL.md"
+  },
+  {
+    "name": "offline-seed-data-shadows-live-capture",
+    "category": "Engineering and delivery",
+    "description": "Use when an import succeeds but the output unexpectedly contains fallback, demo or stale cached data.",
+    "path": "skills/offline-seed-data-shadows-live-capture/SKILL.md"
+  },
+  {
+    "name": "orphaned-worktree-commits",
+    "category": "Engineering and delivery",
+    "description": "Use when a local Git commit disappeared after a branch or worktree was removed and may still exist in the object database.",
+    "path": "skills/orphaned-worktree-commits/SKILL.md"
+  },
+  {
+    "name": "pandas-3-str-dtype-scan-false-negative",
+    "category": "Engineering and delivery",
+    "description": "Use when a pandas 3 text scan silently skips strings or a conversion truncates labels and merges distinct groups.",
+    "path": "skills/pandas-3-str-dtype-scan-false-negative/SKILL.md"
+  },
+  {
+    "name": "playwright-evaluate-chainable-return-hang",
+    "category": "Engineering and delivery",
+    "description": "Use when a browser-side action runs but page.evaluate never resolves or returns an unexpected object.",
+    "path": "skills/playwright-evaluate-chainable-return-hang/SKILL.md"
+  },
+  {
+    "name": "publish-multipage-site-as-claude-artifacts",
+    "category": "Engineering and delivery",
+    "description": "Use when asked to publish linked HTML pages as Claude artifacts and the host supports creating and updating them.",
+    "path": "skills/publish-multipage-site-as-claude-artifacts/SKILL.md"
+  },
+  {
+    "name": "python-dual-import-root-duplicate-classes",
+    "category": "Engineering and delivery",
+    "description": "Use when two classes appear identical but isinstance, registration, exception handling or identity checks disagree.",
+    "path": "skills/python-dual-import-root-duplicate-classes/SKILL.md"
+  },
+  {
+    "name": "python-server-memory-profiling",
+    "category": "Engineering and delivery",
+    "description": "Use when investigating high baseline memory, startup peaks, growth across requests or out-of-memory failures.",
+    "path": "skills/python-server-memory-profiling/SKILL.md"
+  },
+  {
+    "name": "rdap-domain-availability-checks",
+    "category": "Engineering and delivery",
+    "description": "Use when screening candidate domains through public RDAP registration records or investigating ambiguous availability results.",
+    "path": "skills/rdap-domain-availability-checks/SKILL.md"
+  },
+  {
+    "name": "strict-process-monitor-false-kills-macos",
+    "category": "Engineering and delivery",
+    "description": "Use when a supervised job stops unexpectedly and the monitor reports a sampling timeout, missing process or resource limit.",
+    "path": "skills/strict-process-monitor-false-kills-macos/SKILL.md"
+  },
+  {
+    "name": "tracked-code-imports-untracked-file",
+    "category": "Engineering and delivery",
+    "description": "Use when code runs locally but depends on untracked helpers, ignored inputs or generated files absent from version control.",
+    "path": "skills/tracked-code-imports-untracked-file/SKILL.md"
+  },
+  {
+    "name": "webgl-game-headless-playtest",
+    "category": "Engineering and delivery",
+    "description": "Use to automate a browser game's input and state checks, diagnose stalls and measure rendering under repeatable conditions.",
+    "path": "skills/webgl-game-headless-playtest/SKILL.md"
+  }
+]

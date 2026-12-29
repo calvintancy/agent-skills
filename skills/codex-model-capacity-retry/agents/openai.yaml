@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Model Capacity Retry"
+  short_description: "Recover safely from model-capacity interruptions"
+  default_prompt: "Automatically resume logical agent work after a model-capacity interruption. Preserve partial outputs, obey active resource guards, and retry or queue the same configured route until normal verification succeeds."
