@@ -1,0 +1,4 @@
+interface:
+  display_name: "Regression Explorer"
+  short_description: "Explore coefficients, uncertainty and robustness across models"
+  default_prompt: "Use $regression-explorer to turn my regression results into an interactive coefficient chart with standard errors and robustness checks."

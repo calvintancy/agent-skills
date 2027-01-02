@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Regression Explorer</title>
+<style>
+:root{color-scheme:light dark;--fg:var(--foreground,#162b3a);--q:var(--muted-foreground,#526775);--line:var(--border,#d7e0e6);--a:var(--chart-1,#1e55ab);--b:#067565;--bg:var(--card,#fff);--pale:color-mix(in srgb,var(--fg) 4%,transparent);--focus:color-mix(in srgb,var(--b) 8%,transparent)}
+@media(prefers-color-scheme:dark){:root{--fg:var(--foreground,#eef6fa);--q:var(--muted-foreground,#adbdc9);--line:var(--border,#344650);--a:#83bcff;--b:#63d6bd;--bg:var(--card,#19252e)}}
+*{box-sizing:border-box}body{margin:0;font:13px/1.36 var(--font-sans,system-ui,sans-serif);color:var(--fg);font-variant-numeric:tabular-nums}
+main{max-width:960px;margin:auto}h2{font-size:17px;letter-spacing:-.025em;margin:0}h3{font-size:15px;letter-spacing:-.015em;margin:17px 0 0}p{font-size:12px;color:var(--q);margin:4px 0 9px}
+.controls,.legend{display:flex;gap:6px 10px;align-items:center;margin:7px 0;flex-wrap:wrap;font-size:12px}
+select{border-radius:6px;background:var(--bg);border:1px solid var(--line);padding:4px 6px;color:var(--fg);font:inherit;max-width:100%;cursor:pointer}
+label{display:inline-flex;align-items:center;gap:5px}button{appearance:none;font:inherit;color:inherit;padding:0;background:none;margin:0;border:0;text-align:inherit;cursor:pointer;font-variant-numeric:tabular-nums}
+button:focus-visible,select:focus-visible{outline:2px solid var(--a);outline-offset:1px;z-index:1}
+.a{--c:var(--a)}.b{--c:var(--b)}.legend{gap:4px 16px;font-size:11.5px;color:var(--q);margin:9px 0}
+.legend b,.coef,.num{color:var(--c)}.legend b:before{content:"";display:inline-block;width:7px;height:7px;background:var(--c);border-radius:50%;margin-right:5px}
+.grid{display:grid;grid-template-columns:clamp(109px,20%,153px) repeat(var(--ys),minmax(0,1fr));gap:0 12px;align-items:center}
+.first{font-size:11.5px;color:var(--q);line-height:1.35}.top{border-block:1px solid var(--line);padding:6px 0;font-size:12.5px;font-weight:650;text-align:center}
+.top>div:first-child{text-align:left}.top .coef{display:block;font-weight:650;font-size:13px;line-height:1.28}.top .cols{text-align:left}
+.hdr{display:flex;gap:10px;align-items:baseline;justify-content:space-between;padding:6px 0 3px;font-size:11px;color:var(--q);border-top:1px solid var(--line);margin-top:3px}
+.hdr b{font-size:12px;color:var(--fg);font-weight:630}.hdr:first-child{border:0;margin-top:0}
+.row{min-height:calc(17px * var(--ns));padding:1px 0}.row:nth-child(even){background:var(--pale)}.row.primary,.row.selected,.summary[aria-pressed=true]{background:var(--focus)}
+.primary .method{font-weight:700}.primary .method:after{content:' •';color:var(--b)}
+.method{font-size:12px;line-height:1.15;padding:3px;overflow-wrap:anywhere}.pair{display:grid;grid-auto-rows:minmax(16px,auto);border-radius:4px;min-width:0}
+.cell{display:flex;align-items:center;gap:6px;min-width:0;line-height:1.15}
+.num{min-width:40px;font-weight:550;text-align:right;padding-right:3px;font-size:11.5px;white-space:nowrap}
+.track{position:relative;height:16px;flex:1;min-width:0;margin:0 4px 0 3px;background:linear-gradient(var(--line),var(--line)) center / 100% 1px no-repeat}
+.track:before{content:"";position:absolute;height:100%;left:50%;border-left:1px dashed var(--q)}
+.ci{position:absolute;top:5px;height:6px;border-inline:1.2px solid var(--c);background:linear-gradient(var(--c),var(--c)) center / 100% 1.7px no-repeat}
+.ci:after{content:"";position:absolute;left:var(--at,50%);top:0;transform:translateX(-50%);height:6px;width:6px;border-radius:50%;background:var(--c)}
+.invalid{font-size:10px;text-align:left;color:var(--q);white-space:nowrap}.invalid .track{background:none}.num.unavailable{color:var(--q)}
+.pair:hover,.pair[aria-expanded=true],.summary:hover{background:color-mix(in srgb,var(--a) 9%,transparent)}
+.detail{border-left:2px solid var(--b);background:var(--pale);padding:7px 9px;font-size:12px;line-height:1.6}.detail b{color:var(--c)}.detail strong{display:block}
+.bottom{border-top:1px solid var(--line);padding-top:5px}
+.summary{width:100%;padding:3px 0;min-height:calc(17px * var(--ns));border-bottom:1px solid var(--line);font-size:12px}.summary[aria-pressed=true] .method{font-weight:700}
+.ticks{display:flex;gap:1px;flex:1;min-width:0}.ticks i{flex:1;height:8px;background:color-mix(in srgb,var(--q) 16%,transparent);border-radius:1px}
+.ticks i.on{background:var(--c)}.ticks i.na{background:repeating-linear-gradient(-45deg,var(--q) 0 1px,transparent 1px 2px)}
+.ticks i.last{margin-right:3px}.score{font-size:11px;text-align:right;min-width:34px;color:var(--c);font-weight:550;line-height:1.3;white-space:nowrap}
+.slabel{font-size:12px;color:var(--q);padding:0 0 3px}.rapid{display:flex;align-items:center;gap:6px}
+#countHead{font-size:12px}.tally{margin:5px 0 2px}#countHead .first{font-weight:600}
+@media(max-width:555px){h2{font-size:15px}h3{font-size:14px}p,.controls,.legend{font-size:11px}.controls{gap:5px 6px}select{padding:4px 3px}.legend{gap:3px 10px}
+.grid{grid-template-columns:86px repeat(var(--ys),minmax(0,1fr));column-gap:5px}.top,.first,#countHead,#countHead .first,.hdr,.method,.num{font-size:10.5px}.top .coef{font-size:11.5px}
+.num{padding-right:1px;min-width:29px;font-size:10px}.cell{gap:1px}.track{margin:0 2px}.ci:after{width:5px;height:5px;top:.5px}.method{padding-left:1px}.detail{font-size:11px}
+.rapid{gap:3px}.ticks{gap:0}.ticks i{border-radius:0;height:6px}.ticks i.last{margin-right:1px}.score{font-size:10px;min-width:26px}.hdr b{font-size:11px}.hdr span{font-size:10px}.fullword{display:none}
+}
+@media(max-width:350px){.grid{grid-template-columns:77px repeat(var(--ys),minmax(0,1fr));gap:3px}.ticks{display:none}.rapid{justify-content:center}.top,.first,#countHead,.method{font-size:10px}.hdr span{display:none}.cell{gap:0}.num{font-size:9.5px}}
+[hidden]{display:none!important}.method,.top>div{overflow-wrap:anywhere}
+.strip{max-width:100%;overflow-x:auto}.strip>div{min-width:calc(145px + var(--ys) * 148px)}
+@media(max-width:620px){.strip>div{min-width:calc(85px + var(--ys) * 78px)}}
+@media(max-width:385px){.strip>div{min-width:calc(77px + var(--ys) * 72px)}}
+#tabs{display:inline-flex;gap:2px;background:var(--pale);padding:3px;border:1px solid var(--line);border-radius:8px}
+#tabs button{font-weight:600;padding:4px 9px;border-radius:5px;color:var(--q)}#tabs button[aria-pressed=true]{box-shadow:0 1px 4px #0002;background:var(--bg);color:var(--fg)}
+.controls label{min-width:0}.controls select{max-width:100%;min-width:0}
+.top .first{line-height:1.15}.top .coef{line-height:1.5}
+#note{margin-top:6px}.method:hover{text-decoration:underline}
+.method small{display:block;color:var(--q);font-weight:normal;font-size:10px}
+.line2{font-size:10.5px;font-weight:400;color:var(--q);display:block}.compare .cell{line-height:1.25}
+.compare .pair{grid-auto-rows:minmax(20px,auto)}.compare .num{min-width:48px}
+.methods .num{font-weight:570}
+.plotNote{color:var(--q);font-size:11px}
+.ci{min-width:1px}.summary .method:hover{text-decoration:none}
+.detail{overflow-wrap:anywhere}.legend{line-height:1.4}
+#status{font-size:12px;color:var(--q)}.controls button:hover{color:var(--fg)}
+@media(max-width:555px){.compare .num{min-width:32px;font-size:10px}.line2{font-size:9px}.method small{font-size:9px}}
+</style></head><body><main>
+<h2 id="title"></h2><p id="subtitle"></p>
+<div class="controls" id="filters"><select id="collection" aria-label="Collection"></select><select id="group" aria-label="Group"></select><select id="model" aria-label="Specification"></select></div>
+<div id="status" role="status">Loading estimates…</div>
+<section id="results" hidden>
+<div class="controls">
+<div id="tabs" role="group" aria-label="Compare"><button id="seeX">All X</button><button id="seeSE">All SEs</button></div>
+<label id="xLabel">X <select id="x"></select></label><label id="mLabel">SE <select id="method"></select></label>
+<select id="period" aria-label="Period"></select>
+</div>
+<div class="controls"><label>Values <select id="stat"></select></label><label id="scaleLabel">Scale <select id="scale"></select></label></div>
+<p id="note"></p><div class="legend" id="legend"></div>
+<div class="strip"><div><div id="head" class="grid top"></div><div id="plot"></div></div></div>
+<p id="foot" class="bottom"></p>
+<section id="overview"><h3 id="countTitle"></h3><p id="countNote"></p>
+<div class="strip"><div><div class="grid top" id="countHead"></div><div id="counts"></div></div></div></section>
+<p id="notes"></p></section>
+</main>
+<script>
+'use strict';
+const D=REGRESSION_DATA;
+const $=id=>document.getElementById(id),unique=items=>Array.from(new Set(items));
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const colors=['var(--a)','var(--b)','var(--chart-3,#be600b)','var(--chart-4,#9556b4)','var(--chart-5,#b34654)','var(--chart-6,#658319)'];
+const ink=s=>'--c:'+colors[s%colors.length];
+const val=id=>$(id).selectedOptions[0]?.textContent??'';
+function options(id,names,preferred,values=null){
+ const el=$(id);el.replaceChildren();
+ names.forEach((s,i)=>el.add(new Option(s,values?values[i]:i)));
+ el.selectedIndex=Math.max(0,names.indexOf(preferred));
+}
+const fmt=x=>Number(x).toLocaleString('en-US');
+const num=x=>x===null?'—':(x!==0&&(Math.abs(x)<.0005||Math.abs(x)>9999)?x.toExponential(2):x.toFixed(3)).replace('-','−');
+const sign=x=>x==null?'—':(x>0?'+':'')+num(x);
+const prob=x=>x==null?'—':x<.001?'<.001':Math.abs(x-.05)<.00005?(x<.05?'<.05':'≥.05'):Math.abs(x-.05)<.0005?x.toFixed(4):x.toFixed(3);
+const statNames=['SE','Lower','Upper','Raw p',D.adjustment,D.family];
+let A,seq=0,view=D.start,mode,si,xi,wi,sd;
+function switchFilter(start){
+ const keys=['collection','group','model'];let chosen=D.index;
+ keys.forEach((id,i)=>{
+  const values=unique(chosen.map(t=>t[i]));
+  if(i>=start)options(id,values,val(id));
+  $(id).hidden=values.length===1&&!values[0];
+  chosen=chosen.filter(t=>t[i]===val(id));
+ });
+ return D.index.indexOf(chosen[0]);
+}
+async function load(start){
+ const token=++seq;
+ try{
+  $('status').textContent='Loading estimates…';$('status').hidden=false;$('results').hidden=true;
+  const index=switchFilter(start),str=atob(D.blocks[index]),bytes=new Uint8Array(str.length);
+  for(let i=0;i<str.length;i++)bytes[i]=str.charCodeAt(i);
+  const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+  const block=await new Response(stream).json();
+  if(token!==seq)return;A=block;
+  options('x',A.x,val('x')||D.x);options('period',A.period,val('period'));
+  options('method',A.method,val('method')||D.primary);
+  options('scale',['Original units',D.scale_label],val('scale')||(view==='exposures'?D.scale_label:'Original units'));
+  if(!A.canScale)$('scale').selectedIndex=0;
+  $('scaleLabel').hidden=!A.canScale;$('period').hidden=A.period.length===1;
+  $('status').hidden=true;$('results').hidden=false;
+  document.documentElement.style.setProperty('--ys',A.outcome.length);
+  document.documentElement.style.setProperty('--ns',A.sample.length);
+  if(A.x.length===1)view='methods';
+  if(A.method.length===1&&A.x.length>1)view='exposures';
+  draw();
+ }catch(e){$('results').hidden=true;$('status').hidden=false;$('status').textContent='Cannot load estimates. Open in a current browser with DecompressionStream support. '+e.message;console.error(e)}
+}
+function get(x,w,s,y){return A.effects[[x,w,s,y].join('.')]}
+function data(x,w,s,y,m){
+ const a=get(x,w,s,y);
+ if(!a)return {missing:'No result supplied'};
+ const stat=a[5][m],factor=sd?a[1]:1,b=a[0]==null?null:a[0]*factor;
+ const base={b,size:a.slice(2,5),sd:a[1]};
+ if(!Array.isArray(stat))return {...base,missing:stat||'Method unavailable'};
+ return {...base,se:stat[0]*factor,lo:stat[1]*factor,hi:stat[2]*factor,stats:stat};
+}
+const unit=x=>sd?D.scale_label:A.meta[x][0];
+const effect=v=>sign(v.b)+(v.b==null?'':D.suffix);
+function describe(v,s){
+ const size=v.size||[],counts=size.map((n,i)=>n?fmt(n)+' '+['rows','zones','dates'][i]:'').filter(Boolean).join(' · ');
+ const prefix=A.sample[s]+' · '+(v.b!=null?effect(v)+' · ':'');
+ if(v.missing)return prefix+v.missing;
+ const probs=A.stats.filter(k=>v.stats[k]!=null).map(k=>statNames[k]+' '+prob(v.stats[k])).join(' · ');
+ return prefix+'SE '+num(v.se)+' · '+D.confidence+' CI ['+sign(v.lo)+', '+sign(v.hi)+']'+(probs?' · '+probs:'')+(counts?' · '+counts:'');
+}
+function detail(btn,x,y,m,values){
+ const prior=$('plot').querySelector('[aria-expanded=true]');$('detail')?.remove();
+ if(prior){prior.setAttribute('aria-expanded','false');prior.parentNode.classList.remove('selected')}
+ if(prior===btn)return;btn.setAttribute('aria-expanded','true');btn.parentNode.classList.add('selected');
+ const el=document.createElement('div');el.id='detail';el.className='detail';el.setAttribute('role','status');
+ el.innerHTML='<strong>'+esc([A.x[x],unit(x),A.outcome[y],A.method[m]].filter(Boolean).join(' · '))+'</strong>'+
+  values.map((v,s)=>'<div style="'+ink(s)+'"><b>'+esc(A.sample[s])+'</b>'+esc(describe(v,s).slice(A.sample[s].length))+'</div>').join('');
+ btn.parentNode.after(el);
+}
+function cell(v,s,span){
+ const text=v.missing?'n/a':si?prob(v.stats[si]):mode?effect(v):num(v.se);
+ let line='';
+ if(!v.missing){
+  const pos=x=>50+49*x/span;
+  const at=v.hi===v.lo?50:100*(v.b-v.lo)/(v.hi-v.lo);
+  line='<i class="ci" style="left:'+pos(v.lo)+'%;width:'+(pos(v.hi)-pos(v.lo))+'%;--at:'+at+'%"></i>';
+ }
+ return '<div class="cell" style="'+ink(s)+'"><div class="track">'+line+'</div><span class="num'+(v.missing?' unavailable':'')+'">'+esc(text)+'</span></div>';
+}
+function show(target,idx){
+ if(target==='methods')$('x').value=idx;else $('method').value=idx;
+ if(target!==view&&sd===(target==='methods')&&A.canScale)$('scale').selectedIndex=target==='methods'?0:1;
+ view=target;draw();
+}
+function draw(){
+ mode=view==='exposures';
+ const code=+$('stat').value||0;
+ const choices=[0,...A.stats];options('stat',choices.map(k=>k?statNames[k]:(mode?'Estimate':'Standard error')),null,choices);
+ si=choices.includes(code)?code:0;$('stat').value=si;
+ xi=+$('x').value;wi=+$('period').value;sd=A.canScale&&+$('scale').value===1;
+ const mi=+$('method').value;
+ $('tabs').hidden=A.x.length<2||A.method.length<2;
+ $('seeX').setAttribute('aria-pressed',mode);$('seeSE').setAttribute('aria-pressed',!mode);
+ $('xLabel').hidden=mode;$('mLabel').hidden=!mode;
+ const rows=mode?A.x:A.method, title=si?statNames[si]:(mode?'Estimate':'SE');
+ let limit=0,missing=0;
+ const grid=rows.map((_,i)=>A.outcome.map((o,y)=>A.sample.map((_,s)=>{
+  const v=data(mode?i:xi,wi,s,y,mode?mi:i);
+  if(!v.missing)limit=Math.max(limit,Math.abs(v.lo),Math.abs(v.hi),Math.abs(v.b));else missing++;
+  return v;
+ })));
+ const tick=Math.pow(10,Math.floor(Math.log10(limit||1)))/2,span=limit?Math.ceil(limit/tick)*tick:1;
+ $('note').textContent=mode?(sd?D.scale_label+' · Each row uses the stated scale for that predictor.':'Units vary by predictor. Read each row in its own units.')+' Select an X name to compare standard errors.':
+  [A.x[xi],unit(xi),A.meta[xi][1]].filter(Boolean).join(' · ');
+ $('legend').innerHTML=A.sample.map((lab,s)=>{
+  const sizes=unique(grid.flatMap(row=>row.map(col=>col[s].size?.join('|')).filter(Boolean)));
+  let sampleInfo=sizes.length===1?sizes[0].split('|').map((v,i)=>v?fmt(v)+' '+['rows','zones','dates'][i]:'').filter(Boolean).join(' · '):sizes.length?'Sample sizes vary':'';
+  return '<span style="'+ink(s)+'"><b>'+esc(lab)+'</b> '+esc(sampleInfo)+'</span>';
+ }).join('');
+ $('head').innerHTML='<div class="first">'+(mode?'Predictor':'Estimates')+(!mode?A.sample.map((s,i)=>'<span class="coef" style="'+ink(i)+'">'+esc(s)+'</span>').join(''):'')+'</div>'+A.outcome.map((y,i)=>'<div>'+esc(y)+(mode?'':A.sample.map((s,j)=>'<span class="coef" style="'+ink(j)+'">'+esc(effect(grid[0][i][j]))+'</span>').join(''))+'</div>').join('');
+ $('plot').className=mode?'compare':'methods';
+ $('plot').replaceChildren();
+ rows.forEach((lab,i)=>{
+  if(!i||(!mode&&A.families[i]!==A.families[i-1])){
+   const cap=document.createElement('div');cap.className='hdr';
+   cap.innerHTML='<b>'+esc(mode?A.method[mi]:A.families[i])+'</b><span>±'+esc(Number(span.toPrecision(5)))+esc(D.suffix)+' · '+esc(title)+'</span>';
+   $('plot').appendChild(cap);
+  }
+  const row=document.createElement('div'),x=mode?i:xi,m=mode?mi:i;
+  row.className='grid row'+((!mode&&lab===D.primary)||(mode&&i===xi)?' primary':'');
+  const name=document.createElement('button');name.className='method';name.textContent=lab;
+  if(mode&&!sd&&A.meta[x][0]){const u=document.createElement('small');u.textContent=A.meta[x][0];name.appendChild(u)}
+  name.title=mode?'Compare all SEs for '+lab:'Compare X using '+lab;
+  if(A.x.length>1&&A.method.length>1)name.onclick=()=>{show(mode?'methods':'exposures',i);$('tabs').scrollIntoView({block:'nearest'})};
+  else{name.disabled=true;name.title=lab}
+  row.appendChild(name);
+  grid[i].forEach((values,j)=>{
+   const btn=document.createElement('button');btn.className='pair';btn.setAttribute('aria-expanded','false');
+   btn.title=A.x[x]+' · '+A.outcome[j]+' · '+A.method[m]+'\n'+values.map(describe).join('\n');
+   btn.setAttribute('aria-label',btn.title);
+   btn.innerHTML=values.map((v,s)=>cell(v,s,span)).join('');
+   btn.onclick=()=>detail(btn,x,j,m,values);
+   row.appendChild(btn);
+  });
+  $('plot').appendChild(row);
+ });
+ $('foot').textContent='Select a cell for estimates and uncertainty. Dashed lines mark zero. Bars show '+D.confidence+' intervals.'+(missing?' Select n/a for the reason.':'')+(!mode&&A.method.includes(D.primary)?' The highlighted row is the primary method.':'');
+ $('overview').hidden=mode||!A.stats.length||A.period.length===1;
+ if(!$('overview').hidden)overview();
+}
+function overview(){
+ const k=si||A.stats[0];
+ $('countTitle').textContent='Methods with '+statNames[k]+' < .05 by period';
+ $('countNote').textContent='Each strip follows the method order above. Only valid p-values enter the counts. The methods share data and do not constitute independent tests.';
+ $('countHead').innerHTML='<div class="first">Period</div>'+A.outcome.map(c=>'<div>'+esc(c)+'</div>').join('');
+ $('counts').replaceChildren();
+ A.period.forEach((w,i)=>{
+  const row=document.createElement('button');row.className='grid summary';
+  row.setAttribute('aria-pressed',i===wi);
+  row.innerHTML='<div class="method">'+esc(w)+'</div>'+A.outcome.map((o,y)=>'<div>'+A.sample.map((sample,s)=>{
+   const stats=get(xi,i,s,y)?.[5]||A.method.map(()=>null);
+   const tests=stats.map(v=>Array.isArray(v)?v[k]:null),valid=tests.filter(v=>v!=null),hits=valid.filter(v=>v<.05).length;
+   const marks=tests.map((v,m)=>'<i title="'+esc(A.method[m]+' '+statNames[k]+' '+prob(v))+'" class="'+(v==null?'na':v<.05?'on':'')+(A.families[m+1]!==A.families[m]?' last':'')+'"></i>').join('');
+   return '<div class="rapid" style="'+ink(s)+'"><span class="ticks">'+marks+'</span><span class="score">'+(valid.length?hits+'/'+valid.length:'n/a')+'</span></div>';
+  }).join('')+'</div>').join('');
+  row.onclick=()=>{$('period').value=i;draw();$('period').scrollIntoView({block:'nearest'})};
+  $('counts').appendChild(row);
+ });
+}
+document.title=$('title').textContent=D.title;$('subtitle').textContent=D.subtitle;$('notes').textContent=D.note;
+['collection','group','model'].forEach((id,i)=>$(id).onchange=()=>load(i+1));
+for(const id of ['period','method','x','scale','stat'])$(id).onchange=draw;
+$('seeX').onclick=()=>show('exposures',+$('method').value);
+$('seeSE').onclick=()=>show('methods',+$('x').value);
+load(0);
+</script></body></html>

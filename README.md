@@ -1,6 +1,6 @@
 # Agent Skills
 
-107 portable skills for coding agents. Start with [Poteto Prompt](skills/poteto-prompt/SKILL.md), pick one of the six swarms, [browse the full catalog](CATALOG.md), or search [catalog.json](catalog.json) by name and description.
+108 portable skills for coding agents. Start with [Poteto Prompt](skills/poteto-prompt/SKILL.md), pick one of the six swarms, [browse the full catalog](CATALOG.md), or search [catalog.json](catalog.json) by name and description.
 
 The swarm collection draws on [Lauren Tan (@poteto)](https://github.com/poteto) and her work on [pstack](https://github.com/cursor/plugins/tree/main/pstack). Game Swarm adapts her [game development post](https://x.com/poteto/status/2131783153215766591). See [credits and upstream sources](UPSTREAM.md).
 

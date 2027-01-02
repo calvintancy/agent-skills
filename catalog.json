@@ -204,6 +204,12 @@
     "path": "skills/pyfixest-wald-inference/SKILL.md"
   },
   {
+    "name": "regression-explorer",
+    "category": "Empirical research and replication",
+    "description": "Build an offline interactive coefficient chart from regression results. Use for side-by-side comparisons of predictors, outcomes, standard errors, samples or time windows, especially requests for all X, Y and SE combinations, confidence intervals or robustness across specifications.",
+    "path": "skills/regression-explorer/SKILL.md"
+  },
+  {
     "name": "rehearse-one-time-real-run",
     "category": "Empirical research and replication",
     "description": "Rehearse a restricted or one-time analysis before accessing held-out outcomes. Validate the frozen workflow, failure handling, restart behavior, independent checks and correction process.",

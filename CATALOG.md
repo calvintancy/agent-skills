@@ -30,7 +30,7 @@ Each entry opens the instructions for one skill. Keep its scripts and references
 - [pua-focus](skills/pua-focus/SKILL.md) — Focused troubleshooting coaching when explicitly requested as pua-focus or PUA mode.
 - [skill-lab](skills/skill-lab/SKILL.md) — Measure whether an agent skill or instruction improves outcomes using matched tasks, isolated runs and blinded scoring. Use for skill evaluations and comparisons. Skip ordinary skill authoring and profile checks.
 
-## Empirical research and replication (19)
+## Empirical research and replication (20)
 
 - [aea-referee](skills/aea-referee/SKILL.md) — Review an empirical economics manuscript, research design or revision. Evaluate identification, measurement, inference, reproducibility and whether the evidence supports the claims.
 - [audit-the-claim-layer](skills/audit-the-claim-layer/SKILL.md) — Audit statements in reports, documentation or research summaries against their underlying evidence. Use when a conclusion may exceed the scope of a check or reuse stale results.
@@ -44,6 +44,7 @@ Each entry opens the instructions for one skill. Keep its scripts and references
 - [printed-value-object-enumeration](skills/printed-value-object-enumeration/SKILL.md) — Reconcile a reported value with source data, saved objects or code when several documented definitions or versions might explain a mismatch.
 - [prove-pipeline-rebuild-byte-identical](skills/prove-pipeline-rebuild-byte-identical/SKILL.md) — Verify whether a pipeline rebuilds the complete output set byte for byte. Use to isolate hidden inputs, stale artifacts, nondeterministic serialization and genuine value changes.
 - [pyfixest-wald-inference](skills/pyfixest-wald-inference/SKILL.md) — Specify and verify Wald tests in PyFixest. Use for linear contrasts, interactions, custom covariance matrices, rank failures or disagreements about reference distributions.
+- [regression-explorer](skills/regression-explorer/SKILL.md) — Build an offline interactive coefficient chart from regression results. Use for side-by-side comparisons of predictors, outcomes, standard errors, samples or time windows, especially requests for all X, Y and SE combinations, confidence intervals or robustness across specifications.
 - [rehearse-one-time-real-run](skills/rehearse-one-time-real-run/SKILL.md) — Rehearse a restricted or one-time analysis before accessing held-out outcomes. Validate the frozen workflow, failure handling, restart behavior, independent checks and correction process.
 - [replication-package-ships-its-own-outputs](skills/replication-package-ships-its-own-outputs/SKILL.md) — Inspect a replication archive for stored intermediates and results. Use them to verify transcriptions, test a port and distinguish saved-output agreement from fresh computation.
 - [replication-route-finalization](skills/replication-route-finalization/SKILL.md) — Verify a completed replication workflow before integrating it into a shared analysis. Check reruns, dependencies, target coverage, clean execution and evidence consistency.
