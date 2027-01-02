@@ -1,0 +1,4 @@
+interface:
+  display_name: "Do the Hard, Right Thing"
+  short_description: "Fix root causes and push hot paths to measured limits"
+  default_prompt: "Use $do-the-hard-thing to fix the root cause and measure how close any hot path gets to its hardware limit."

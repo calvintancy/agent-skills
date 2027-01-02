@@ -522,6 +522,12 @@
     "path": "skills/brand-rename-sweep-blind-spots/SKILL.md"
   },
   {
+    "name": "do-the-hard-thing",
+    "category": "Engineering and delivery",
+    "description": "Fix recurring bugs and performance bottlenecks at the source. Use when a workaround hides a failure, code slows at scale, a hot path needs optimization, or frames miss budget. Compute hardware limits and keep only measured gains. Keep cold bug fixes simple.",
+    "path": "skills/do-the-hard-thing/SKILL.md"
+  },
+  {
     "name": "git-noninteractive-partial-staging",
     "category": "Engineering and delivery",
     "description": "Stage only some hunks of a file without git add -p (agent shells, CI, no TTY). Use when one file mixes changes for two commits, or interactive git flags are refused. Filters git diff -U0 into git apply --cached --unidiff-zero.",

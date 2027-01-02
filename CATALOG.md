@@ -109,9 +109,10 @@ Each entry opens the instructions for one skill. Keep its scripts and references
 - [swift-test-without-xcode](skills/swift-test-without-xcode/SKILL.md) — Run Swift package checks with macOS Command Line Tools when SwiftPM cannot import Testing or XCTest. Includes a limited synchronous XCTest stand-in.
 - [swiftui-progressview-macos-tint-ignored](skills/swiftui-progressview-macos-tint-ignored/SKILL.md) — Diagnose an ignored tint on a macOS SwiftUI linear ProgressView and build an accessible determinate bar when custom rendering is needed.
 
-## Engineering and delivery (19)
+## Engineering and delivery (20)
 
 - [brand-rename-sweep-blind-spots](skills/brand-rename-sweep-blind-spots/SKILL.md) — Use when renaming a product across code, configuration, generated assets and public-facing text.
+- [do-the-hard-thing](skills/do-the-hard-thing/SKILL.md) — Fix recurring bugs and performance bottlenecks at the source. Use when a workaround hides a failure, code slows at scale, a hot path needs optimization, or frames miss budget. Compute hardware limits and keep only measured gains. Keep cold bug fixes simple.
 - [git-noninteractive-partial-staging](skills/git-noninteractive-partial-staging/SKILL.md) — Stage only some hunks of a file without git add -p (agent shells, CI, no TTY). Use when one file mixes changes for two commits, or interactive git flags are refused. Filters git diff -U0 into git apply --cached --unidiff-zero.
 - [git-worktree-suite-red-missing-ignored-data](skills/git-worktree-suite-red-missing-ignored-data/SKILL.md) — Diagnose a test suite that fails in bulk inside a git worktree but passes in the main checkout. Use for many fixture or setup errors (FileNotFoundError on data/, KeyError on a path variable): git-ignored files don't exist in a worktree.
 - [github-analysis-report-delivery](skills/github-analysis-report-delivery/SKILL.md) — Use when packaging a report for a GitHub release or fixing reader links between documentation, archives and rendered HTML.
