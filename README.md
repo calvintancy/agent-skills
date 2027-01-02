@@ -1,6 +1,6 @@
 # Agent Skills
 
-106 portable skills for coding agents. Start with one of the six swarm workflows, [browse the full catalog](CATALOG.md), or search [catalog.json](catalog.json) by name and description.
+107 portable skills for coding agents. Start with [Poteto Prompt](skills/poteto-prompt/SKILL.md), pick one of the six swarms, [browse the full catalog](CATALOG.md), or search [catalog.json](catalog.json) by name and description.
 
 The swarm collection draws on [Lauren Tan (@poteto)](https://github.com/poteto) and her work on [pstack](https://github.com/cursor/plugins/tree/main/pstack). Game Swarm adapts her [game development post](https://x.com/poteto/status/2131783153215766591). See [credits and upstream sources](UPSTREAM.md).
 
@@ -9,6 +9,18 @@ The swarm collection draws on [Lauren Tan (@poteto)](https://github.com/poteto) 
 > Use https://github.com/calvintancy/agent-skills as a skill library. Read catalog.json, choose the skills relevant to my task and open each matching `SKILL.md` at the listed path. Resolve scripts and references relative to that skill folder. Follow the current project rules and permissions. Tell me when a tool or check is unavailable.
 
 Agents with Git access can clone this repository. Agents with only a web reader can start with the [raw catalog](https://raw.githubusercontent.com/calvintancy/agent-skills/main/catalog.json) and resolve each path against the same base URL. For an offline copy, [download the source ZIP](https://github.com/calvintancy/agent-skills/archive/refs/heads/main.zip).
+
+## One command for eight skills
+
+[Poteto Prompt](skills/poteto-prompt/SKILL.md) takes a goal and runs the relevant swarms, [Code 100x](skills/code-100x/SKILL.md) and [Do the Hard Thing](skills/do-the-hard-thing/SKILL.md) together. It works independently of pstack. Use `$poteto-prompt` in Codex, `/poteto-prompt` in Claude Code or `/calvin-skills:poteto-prompt` with the Claude plugin.
+
+```text
+$poteto-prompt Fix duplicate orders on reconnect and test whether a broken retry guard would slip through.
+$poteto-prompt all audit Check our game for balance issues and frame drops. Leave the project untouched.
+$poteto-prompt plan codex100 speed Find out how much faster we can make the importer.
+```
+
+Use `all` to consider every applicable skill, `audit` for read-only work or `plan` to see the proposed steps before execution. A bare command continues the current task.
 
 ## Choose a swarm
 
@@ -64,6 +76,10 @@ cd agent-skills
 Choose one destination your client reads. The installer uses Python 3 and the local checkout. It copies whole folders, skips existing paths including symlinks, and makes no network calls.
 
 ```sh
+# Install Poteto Prompt and the eight skills it uses. Existing copies stay in place.
+python3 install.py --dest "$HOME/.agents/skills" --only poteto-prompt
+python3 install.py --dest "$HOME/.claude/skills" --only poteto-prompt
+
 # Preview all skills for agents that use the shared skills folder
 python3 install.py --dest "$HOME/.agents/skills" --all --dry-run
 

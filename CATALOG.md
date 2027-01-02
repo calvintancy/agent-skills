@@ -11,7 +11,7 @@ Each entry opens the instructions for one skill. Keep its scripts and references
 - [research-swarm](skills/research-swarm/SKILL.md) — Independently reproduce an empirical estimate, trace discrepancies and test sensitivity to defensible research choices. Use for empirical replication and robustness across specifications. Skip general literature searches and ordinary code review.
 - [review-swarm](skills/review-swarm/SKILL.md) — Review a product, feature, system or workflow from multiple perspectives. Use for a critique of real use, failure modes and simpler alternatives. Skip routine diff review and single-bug debugging.
 
-## Agent workflows and evaluation (15)
+## Agent workflows and evaluation (16)
 
 - [background-agent-instant-death-relaunch](skills/background-agent-instant-death-relaunch/SKILL.md) — Use when a background worker exits immediately with no substantive result and the assignment appears never to have started.
 - [claude-code-skill-update-audit](skills/claude-code-skill-update-audit/SKILL.md) — Use when reviewing Claude Code skill updates, missing descriptions, duplicate plugin scopes or unexpected configuration precedence.
@@ -25,6 +25,7 @@ Each entry opens the instructions for one skill. Keep its scripts and references
 - [openclaw-safe-update](skills/openclaw-safe-update/SKILL.md) — Use when reviewing or applying an authorized OpenClaw upgrade involving a gateway, plugins or an external runtime.
 - [parallel-reviewers-private-copies](skills/parallel-reviewers-private-copies/SKILL.md) — Use when authorized reviewers need separate writable workspaces and a shared limit on expensive local computations.
 - [pipeline-handoff](skills/pipeline-handoff/SKILL.md) — Use on explicit request to make a multistep analysis reproducible, verify its outputs and prepare a concise handoff.
+- [poteto-prompt](skills/poteto-prompt/SKILL.md) — Use when asked for Poteto Prompt or to combine multiple skills for one task. Choose and run the relevant app, design, game, mutation, research and review swarms, Code 100x (codex100) and Do the Hard Thing.
 - [pstack-external-runner-gotchas](skills/pstack-external-runner-gotchas/SKILL.md) — Use when an Open Pstack runner fails to start, a requested model is unavailable or a required check cannot run in its environment.
 - [pua-focus](skills/pua-focus/SKILL.md) — Focused troubleshooting coaching when explicitly requested as pua-focus or PUA mode.
 - [skill-lab](skills/skill-lab/SKILL.md) — Measure whether an agent skill or instruction improves outcomes using matched tasks, isolated runs and blinded scoring. Use for skill evaluations and comparisons. Skip ordinary skill authoring and profile checks.

@@ -6,6 +6,10 @@ import shutil
 from pathlib import Path
 
 SOURCE = Path(__file__).resolve().parent / "skills"
+POTETO_SKILLS = {
+    "app-swarm", "design-swarm", "game-swarm", "mutation-swarm",
+    "research-swarm", "review-swarm", "code-100x", "do-the-hard-thing",
+}
 
 
 def main():
@@ -14,7 +18,8 @@ def main():
     choice = parser.add_mutually_exclusive_group(required=True)
     choice.add_argument("--all", action="store_true", help="all bundled skills")
     choice.add_argument("--swarm", action="store_true", help="the six swarm skills")
-    choice.add_argument("--only", nargs="+", metavar="NAME", help="one or more skill names")
+    choice.add_argument("--only", nargs="+", metavar="NAME",
+                        help="one or more skill names (poteto-prompt includes its eight related skills)")
     parser.add_argument("--dry-run", action="store_true", help="show changes without writing")
     args = parser.parse_args()
 
@@ -24,6 +29,8 @@ def main():
     names = set(args.only or folders)
     if args.swarm:
         names = {name for name in names if name.endswith("-swarm")}
+    if "poteto-prompt" in names:
+        names.update(POTETO_SKILLS)
     missing = names.difference(folders)
     if missing:
         parser.error("unknown skills: " + ", ".join(sorted(missing)))

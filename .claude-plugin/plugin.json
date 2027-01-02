@@ -1,6 +1,6 @@
 {
   "name": "calvin-skills",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "description": "Swarm workflows, empirical research checks, data tools and engineering guides for AI agents.",
   "author": {"name": "calvintancy"},
   "repository": "https://github.com/calvintancy/agent-skills",

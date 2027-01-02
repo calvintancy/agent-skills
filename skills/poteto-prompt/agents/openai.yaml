@@ -1,0 +1,4 @@
+interface:
+  display_name: "Poteto Prompt"
+  short_description: "Run the right mix of swarm and engineering skills"
+  default_prompt: "Use $poteto-prompt to choose and run the right skills for my current task."

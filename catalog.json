@@ -108,6 +108,12 @@
     "path": "skills/pipeline-handoff/SKILL.md"
   },
   {
+    "name": "poteto-prompt",
+    "category": "Agent workflows and evaluation",
+    "description": "Use when asked for Poteto Prompt or to combine multiple skills for one task. Choose and run the relevant app, design, game, mutation, research and review swarms, Code 100x (codex100) and Do the Hard Thing.",
+    "path": "skills/poteto-prompt/SKILL.md"
+  },
+  {
     "name": "pstack-external-runner-gotchas",
     "category": "Agent workflows and evaluation",
     "description": "Use when an Open Pstack runner fails to start, a requested model is unavailable or a required check cannot run in its environment.",
